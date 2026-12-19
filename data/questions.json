@@ -1,0 +1,3337 @@
+[
+  {
+    "id": 1,
+    "question": "Can modular arithmetic operations be computed efficiently?",
+    "options": [
+      "No, they require exponential time",
+      "Only modular addition is efficient",
+      "Only modular multiplication is efficient",
+      "Yes, modular addition, subtraction, and multiplication are efficient"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 2,
+    "question": "How does cryptography enhance the security of smart contracts?",
+    "options": [
+      "By ensuring only authorised entities can create them",
+      "By disabling private keys",
+      "By removing blockchain transparency",
+      "By allowing anyone to create contracts"
+    ],
+    "answer": null,
+    "review": "ambiguous",
+    "note": "A misleading premise: smart contracts are not universally permissioned."
+  },
+  {
+    "id": 3,
+    "question": "If an attacker flips several bits of a ciphertext encrypted with a One-Time Pad, what happens?",
+    "options": [
+      "The receiver cannot decrypt",
+      "The key changes",
+      "The same bits in the plaintext are flipped",
+      "The plaintext disappears"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 4,
+    "question": "What is the goal when combining encryption and message authentication?",
+    "options": [
+      "Increase key length",
+      "Achieve both secrecy and integrity simultaneously",
+      "Simplify encryption",
+      "Reduce message size"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 5,
+    "question": "What is key management central to?",
+    "options": [
+      "Physical storage only",
+      "Hardware performance",
+      "Security of downstream data and tasks",
+      "Network speed"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 6,
+    "question": "How can individuals prove ownership of their cryptocurrency account?",
+    "options": [
+      "By changing the blockchain",
+      "By deleting previous blocks",
+      "By revealing their password publicly",
+      "By demonstrating they are authorised to make transactions with funds on the account"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 7,
+    "question": "In the improved algorithm, what happens when B is odd?",
+    "options": [
+      "Multiply B by N",
+      "Divide X by N",
+      "Square the result",
+      "Multiply the result by X and reduce mod N"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 8,
+    "question": "What does authenticated encryption guarantee?",
+    "options": [
+      "Attackers cannot create a new valid ciphertext",
+      "Attackers cannot see the network",
+      "Attackers cannot observe ciphertexts",
+      "Attackers cannot modify keys"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 9,
+    "question": "What is the best known factoring algorithm today?",
+    "options": [
+      "Newton method",
+      "Pollard rho",
+      "General Number Field Sieve",
+      "Euclidean algorithm"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 10,
+    "question": "What security property results from authenticated encryption combined with CPA security?",
+    "options": [
+      "Chosen-Ciphertext Security (CCA-security)",
+      "Perfect secrecy",
+      "Key secrecy",
+      "Deterministic security"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 11,
+    "question": "Why are elliptic curve groups important in cryptography?",
+    "options": [
+      "No algorithms are known that are faster than generic ones",
+      "They eliminate modular arithmetic",
+      "They require no keys",
+      "They are symmetric algorithms"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 12,
+    "question": "What is a blockchain?",
+    "options": [
+      "A symmetric encryption protocol",
+      "A VPN service",
+      "A distributed ledger technology that records data in a decentralised manner",
+      "A centralised database"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 13,
+    "question": "What does existential unforgeability mean?",
+    "options": [
+      "The attacker cannot modify messages",
+      "The attacker cannot observe communication",
+      "The attacker cannot produce a valid tag for a new message",
+      "The attacker cannot see ciphertext"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 14,
+    "question": "What property does CCA-security imply regarding malleability?",
+    "options": [
+      "CCA-secure schemes must be deterministic",
+      "CCA-secure schemes must use long keys",
+      "CCA-secure schemes require multiple keys",
+      "CCA-secure schemes are non-malleable"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 15,
+    "question": "In the context of symmetric key cryptography, what is the primary purpose of a block cipher?",
+    "options": [
+      "To encrypt data in fixed-size blocks",
+      "To ensure data integrity and authenticity",
+      "To hash data into smaller fixed-size values",
+      "To convert plaintext to binary code"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 16,
+    "question": "Consider a pseudo one-time pad encryption scheme Π constructed using some function G. Which of the following did our proof of security for the pseudo one-time pad show?",
+    "options": [
+      "Π is always computationally secret, for any G.",
+      "Π is always perfectly secret, for any G.",
+      "If G is a pseudorandom generator, then Π is computationally secret.",
+      "If G is a pseudorandom generator, then Π is perfectly secret."
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 17,
+    "question": "What is the main problem with authenticating the plaintext directly?",
+    "options": [
+      "The key becomes longer",
+      "The tag may leak information about the message",
+      "Encryption becomes slower",
+      "The tag cannot be verified"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 18,
+    "question": "Where is transaction information stored in a cryptocurrency system?",
+    "options": [
+      "In a VPN server",
+      "In the data portion of each blockchain block",
+      "In a MAC address table",
+      "In a central bank database"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 19,
+    "question": "What is a hash function?",
+    "options": [
+      "A symmetric encryption algorithm",
+      "A firewall configuration",
+      "A routing protocol",
+      "An algorithm that computes a numerical value representing a file or message"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 20,
+    "question": "Which of the following is an example of where symmetric encryption is used?",
+    "options": [
+      "Blockchain validation",
+      "Full disk encryption (FDE)",
+      "Public key distribution",
+      "Digital signatures"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 21,
+    "question": "What happens if an attacker flips one bit of the ciphertext in the One-Time Pad?",
+    "options": [
+      "The corresponding bit of the plaintext is flipped",
+      "The entire plaintext changes randomly",
+      "The ciphertext becomes invalid",
+      "Decryption fails completely"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 22,
+    "question": "Why is randomization important in encryption?",
+    "options": [
+      "The same message can produce different ciphertexts",
+      "It reduces message length",
+      "It reduces key length",
+      "It increases speed"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 23,
+    "question": "What ensures security and resistance to modification in a blockchain?",
+    "options": [
+      "MAC filtering",
+      "Password authentication",
+      "Cryptographic protocols",
+      "Firewalls"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 24,
+    "question": "What is a common real-world application of MACs?",
+    "options": [
+      "Encrypting passwords",
+      "Generating random numbers",
+      "Compressing messages",
+      "Authenticating communication between a user and a bank"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 25,
+    "question": "In remote working environments, why do organisations use VPNs?",
+    "options": [
+      "To replace company servers",
+      "To disable monitoring",
+      "To reduce network costs",
+      "To allow employees to access company resources securely"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 26,
+    "question": "The Federal Government wants to be able to issue advisories to the general public while ensuring that no one will be able to tamper with their messages or spoof a fake advisory. Which of the following is the best cryptographic approach to address this problem?",
+    "options": [
+      "Use a public-key encryption scheme, with the public key known to everyone, and decrypt each advisory when it is released.",
+      "Use multiple message authentication codes, with each member of the public being given a unique key, and generate one tag per key each time an advisory is released.",
+      "Use a digital signature scheme, with the public key known to everyone, to sign each advisory when it is released.",
+      "Use a message authentication code, with the key known to everyone, to generate a tag for each advisory when it is released."
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 27,
+    "question": "What cryptographic field studies these groups?",
+    "options": [
+      "Hash cryptography",
+      "Block cipher cryptography",
+      "Symmetric cryptography",
+      "Elliptic Curve Cryptography (ECC)"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 28,
+    "question": "What is the goal of the attacker in the CCA experiment?",
+    "options": [
+      "Break the network",
+      "Stop the communication",
+      "Determine which of two messages was encrypted",
+      "Recover the secret key"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 29,
+    "question": "In the Alice and Bob example, who can decrypt the encrypted message?",
+    "options": [
+      "Only Bob with his private key",
+      "Anyone who intercepts the message",
+      "Anyone with Bob’s public key",
+      "Alice using her private key"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 30,
+    "question": "What does a chosen-ciphertext attack model?",
+    "options": [
+      "Situations where the attacker guesses the key",
+      "Situations where the attacker steals hardware",
+      "Situations where an attacker can influence what ciphertexts are decrypted",
+      "Situations where the attacker breaks the algorithm"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 31,
+    "question": "Why is factoring easier than brute-force symmetric attacks of the same bit size?",
+    "options": [
+      "Because RSA is deterministic",
+      "Because symmetric keys are random",
+      "Because integers are small",
+      "Because factoring algorithms run in sub-exponential time"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 32,
+    "question": "What type of attacker is considered in the integrity setting?",
+    "options": [
+      "A passive attacker only observing communication",
+      "A network administrator",
+      "An active attacker who can modify or inject messages",
+      "A hardware attacker"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 33,
+    "question": "What useful property follows from Fermat’s theorem?",
+    "options": [
+      "Numbers become prime",
+      "Division becomes impossible",
+      "Exponents can be reduced modulo the group order",
+      "Encryption becomes deterministic"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 34,
+    "question": "Which encryption scheme is trivially malleable?",
+    "options": [
+      "One-Time Pad",
+      "AES-GCM",
+      "RSA-OAEP",
+      "ChaCha20-Poly1305"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 35,
+    "question": "What happens if a bit of a One-Time Pad ciphertext is flipped?",
+    "options": [
+      "Decryption fails",
+      "The key changes",
+      "The corresponding bit of the plaintext flips",
+      "The ciphertext becomes invalid"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 36,
+    "question": "What is Public Key Infrastructure (PKI)?",
+    "options": [
+      "A hardware-based security device",
+      "Asymmetric encryption protocol",
+      "A framework of technologies and processes used to manage digital keys and certificates",
+      "A password authentication method"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 37,
+    "question": "In the Encrypt-then-Authenticate approach, what is authenticated?",
+    "options": [
+      "The encryption key",
+      "The plaintext",
+      "The MAC key",
+      "The ciphertext"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 38,
+    "question": "What is the principle of 'Perfect Forward Secrecy' in cryptographic protocols?",
+    "options": [
+      "Ensures session keys are not compromised even if the server's private key is exposed.",
+      "Ensures data is encrypted twice for double protection.",
+      "Guarantees the authenticity of messages.",
+      "Provides a perpetual encryption for data at rest."
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 39,
+    "question": "Which secure transport protocols are mentioned as being used by HTTPS?",
+    "options": [
+      "SSH and FTP",
+      "Ethernet and Optical",
+      "TCP and UDP",
+      "SSL and TLS"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 40,
+    "question": "What is the complexity of modular exponentiation using the square-and-multiply method?",
+    "options": [
+      "Linear in the magnitude of B",
+      "Constant time",
+      "Exponential in the modulus",
+      "Polynomial in the length of the inputs"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 41,
+    "question": "Why is digital content difficult to protect?",
+    "options": [
+      "It is simple to copy and distribute",
+      "It cannot be encrypted",
+      "It has no legal protection",
+      "It requires physical storage"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 42,
+    "question": "What type of complexity does this algorithm have?",
+    "options": [
+      "Constant",
+      "Polynomial",
+      "Sub-exponential",
+      "Linear"
+    ],
+    "answer": null,
+    "review": "ambiguous",
+    "note": "Algorithm referred to as “this algorithm” without context."
+  },
+  {
+    "id": 43,
+    "question": "What example is given for asset transfers?",
+    "options": [
+      "Password reset",
+      "Real estate or vehicle ownership transfer",
+      "VPN subscription renewal",
+      "Firewall configuration"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 44,
+    "question": "In the naïve encrypt and authenticate approach, what does the sender do?",
+    "options": [
+      "Encrypt the tag only",
+      "Send plaintext without authentication",
+      "Encrypt the message and separately authenticate the message",
+      "Authenticate the ciphertext only"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 45,
+    "question": "What is another capability of an active attacker besides modifying ciphertexts?",
+    "options": [
+      "Disabling the receiver",
+      "Generating new secret keys",
+      "Changing encryption algorithms",
+      "Injecting new ciphertexts into the communication channel"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 46,
+    "question": "What does the theorem about groups of prime order state?",
+    "options": [
+      "Every group of prime order is cyclic",
+      "Such groups do not exist",
+      "Every element is identity",
+      "Every group of prime order is infinite"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 47,
+    "question": "Why does the improved algorithm run efficiently?",
+    "options": [
+      "The number of iterations is proportional to log B",
+      "The loop runs B times",
+      "It avoids modular arithmetic",
+      "The algorithm avoids multiplication"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 48,
+    "question": "Why are key management services important for access control?",
+    "options": [
+      "They remove auditing requirements",
+      "They automatically encrypt data",
+      "They ensure only authorised personnel access entitled keys",
+      "They allow all employees to access all keys"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 49,
+    "question": "Why are VPNs and TOR important in cryptography?",
+    "options": [
+      "They ensure privacy, security, and anonymity in online communication",
+      "They increase internet speed",
+      "They eliminate the need for authentication",
+      "They replace encryption protocols"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 50,
+    "question": "Which property of a cryptographic hash function ensures that it is infeasible to produce the same hash from two different inputs?",
+    "options": [
+      "Pre-image resistance",
+      "Collision resistance",
+      "Diffusion",
+      "Avalanche effect"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 51,
+    "question": "Why is algorithmic efficiency important in cryptography?",
+    "options": [
+      "Cryptographic algorithms must be implemented efficiently on computers",
+      "Cryptography avoids algorithms",
+      "Efficiency is only theoretical",
+      "Mathematical proofs require efficiency"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 52,
+    "question": "Which approach allows a short key to encrypt long messages?",
+    "options": [
+      "Caesar cipher",
+      "Huffman coding",
+      "Hash functions",
+      "Pseudo One-Time Pad"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 53,
+    "question": "What type of attack is considered in MAC security definitions?",
+    "options": [
+      "Side-channel attack",
+      "Adaptive chosen-message attack",
+      "Timing attack",
+      "Brute force attack"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 54,
+    "question": "What assumption is used in cryptography regarding discrete logs?",
+    "options": [
+      "Discrete logs are random",
+      "Discrete logs are always easy",
+      "Discrete logs do not exist",
+      "Computing discrete logarithms is computationally hard"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 55,
+    "question": "What is the recommended approach to combine encryption and authentication?",
+    "options": [
+      "Hash-then-Encrypt",
+      "Encrypt-then-Authenticate",
+      "Encrypt-and-Authenticate independently",
+      "Authenticate-then-Encrypt"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 56,
+    "question": "What is a pseudorandom number generator (PRNG)?",
+    "options": [
+      "A hashing function",
+      "A symmetric encryption method",
+      "A device that produces true randomness",
+      "An algorithm that generates bit sequences determined by an initial seed"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 57,
+    "question": "What type of attack occurs when an attacker sends ciphertexts to be decrypted?",
+    "options": [
+      "Brute force attack",
+      "Chosen-Ciphertext Attack (CCA)",
+      "Replay attack",
+      "Side-channel attack"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 58,
+    "question": "What relationship exists between secrecy and integrity?",
+    "options": [
+      "They are independent security goals",
+      "Secrecy automatically guarantees integrity",
+      "Integrity guarantees secrecy",
+      "They are identical concepts"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 59,
+    "question": "What properties do smart contracts inherit from the blockchain?",
+    "options": [
+      "Password-only protection",
+      "Transparency, tamper-resistance, and non-repudiation",
+      "Centralised control",
+      "Confidentiality only"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 60,
+    "question": "How many classes of algorithms exist for solving the discrete logarithm problem?",
+    "options": [
+      "Two",
+      "One",
+      "Three",
+      "Four"
+    ],
+    "answer": null,
+    "review": "ambiguous",
+    "note": "The number of algorithm classes depends on the lecture classification."
+  },
+  {
+    "id": 61,
+    "question": "If the powers of an element g produce all elements of G, what is g called?",
+    "options": [
+      "A modulus",
+      "A generator",
+      "A key",
+      "An identity"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 62,
+    "question": "Which of the following is true in the public-key setting, but NOT true in the private-key setting?",
+    "options": [
+      "(Under standard assumptions) there exist schemes that are CPA-secure, but are not CCA-secure.",
+      "Allowing the attacker to have access to an encryption oracle makes no difference when defining security.",
+      "It is possible to achieve perfect secrecy.",
+      "A deterministic encryption scheme cannot be CPA-secure."
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 63,
+    "question": "In multiplicative notation, what represents the identity element?",
+    "options": [
+      "−1",
+      "1",
+      "0",
+      "N"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 64,
+    "question": "Why might cookies need authentication?",
+    "options": [
+      "To shorten messages",
+      "To prevent clients from modifying stored values such as prices",
+      "To reduce server load",
+      "To speed up encryption"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 65,
+    "question": "What can a passive attacker do in the communication model?",
+    "options": [
+      "Modify ciphertexts",
+      "Observe ciphertexts transmitted between sender and receiver",
+      "Decrypt messages",
+      "Change encryption keys"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 66,
+    "question": "What algorithm efficiently computes the greatest common divisor?",
+    "options": [
+      "Fermat algorithm",
+      "Euclidean algorithm",
+      "RSA algorithm",
+      "Newton algorithm"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 67,
+    "question": "What security assumption is required for the encryption scheme in this construction?",
+    "options": [
+      "It must be CPA-secure",
+      "It must use perfect secrecy",
+      "It must be deterministic",
+      "It must use public keys"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 68,
+    "question": "Which of the following is a drawback of the private-key setting that is NOT addressed by the public-key setting?",
+    "options": [
+      "The communicating parties need the ability to generate random bits.",
+      "Users must manage and securely store keys for every other party with whom they wish to communicate securely.",
+      "The communicating parties need to share some secret information in advance.",
+      "The communicating parties need to have some prior relationship."
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 69,
+    "question": "What advantage does ECC have over RSA according to the text?",
+    "options": [
+      "It does not use public keys",
+      "It is slower but more secure",
+      "It requires longer key lengths",
+      "It offers strong security with shorter key lengths"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 70,
+    "question": "What is the central concept of PKI?",
+    "options": [
+      "Use of symmetric keys only",
+      "Use of hashing functions",
+      "Use of asymmetric cryptography with key pairs",
+      "Use of physical key exchange"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 71,
+    "question": "What are the three algorithms that define a MAC?",
+    "options": [
+      "Sign, Verify, Hash",
+      "KeyGen, Encrypt, Decrypt",
+      "Encrypt, Decrypt, Verify",
+      "Gen , Mac, and Vrfy"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 72,
+    "question": "In additive notation, what represents the identity element?",
+    "options": [
+      "−1",
+      "0",
+      "1",
+      "N"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 73,
+    "question": "Who must adhere to PCI requirements?",
+    "options": [
+      "Only software developers",
+      "All processes and businesses involved with payment cards",
+      "Only payment card manufacturers",
+      "Only banks"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 74,
+    "question": "Which of the following BEST describes the security offered by the Diffie-Hellman key-exchange protocol (assuming the DDH problem is hard)?",
+    "options": [
+      "An attacker eavesdropping on an execution of the protocol cannot compute the key shared by the parties.",
+      "An attacker eavesdropping on an execution of the protocol cannot distinguish the key shared by the parties from a uniform key",
+      "An attacker eavesdropping on an execution of the protocol does not know whether the parties have shared a key or not.",
+      "An attacker is unable to impersonate either party taking part in the protocol."
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 75,
+    "question": "What RSA modulus size is recommended for 112-bit security?",
+    "options": [
+      "1024 bits",
+      "512 bits",
+      "128 bits",
+      "2048 bits"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 76,
+    "question": "In the definition of perfect secrecy, what threat model is assumed?",
+    "options": [
+      "The attacker can eavesdrop on a single ciphertext.",
+      "The attacker is able to interfere with the communication channel.",
+      "The attacker can carry out a chosen-plaintext attack.",
+      "The attacker can eavesdrop on as many ciphertexts as it likes."
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 77,
+    "question": "Why are wireless networks inherently vulnerable?",
+    "options": [
+      "They use outdated hardware",
+      "They require passwords",
+      "They transmit data through radio waves",
+      "They use encryption"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 78,
+    "question": "What is the purpose of key management services?",
+    "options": [
+      "To replace security policies",
+      "To eliminate encryption",
+      "To oversee multiple keys across various services within an organisation",
+      "To remove compliance requirements"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 79,
+    "question": "What is transmitted to the receiver in this naïve approach?",
+    "options": [
+      "Ciphertext and authentication tag",
+      "Only tag",
+      "Only ciphertext",
+      "Only key"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 80,
+    "question": "Which cryptosystem is based on factorisation?",
+    "options": [
+      "SSL",
+      "ECC",
+      "Diffie-Hellman",
+      "RSA"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 81,
+    "question": "What forms the foundation of blockchain technology?",
+    "options": [
+      "Cryptographic operations",
+      "VPN protocols",
+      "Network routers",
+      "Firewalls"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 82,
+    "question": "Why is modular exponentiation feasible in cryptography?",
+    "options": [
+      "The result is bounded by the modulus N",
+      "The numbers are always prime",
+      "The algorithm avoids arithmetic",
+      "The exponent is always small"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 83,
+    "question": "What is the most appropriate cryptographic primitive to use if a company wants to distribute authenticated software updates to its customers?",
+    "options": [
+      "Public-key encryption scheme.",
+      "Message authentication code.",
+      "Pseudorandom function/block cipher.",
+      "Digital signature scheme."
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 84,
+    "question": "Why is understanding attacks against cryptographic systems important?",
+    "options": [
+      "It eliminates the need for key management",
+      "It increases encryption speed",
+      "It demonstrates the importance of correct implementation",
+      "It replaces the need for updates"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 85,
+    "question": "How does PKI help during everyday internet browsing?",
+    "options": [
+      "It provides assurance that the website being visited is the correct one",
+      "It increases website loading speed",
+      "It replaces encryption protocols",
+      "It guarantees data storage"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 86,
+    "question": "What does the sender compute when using a MAC?",
+    "options": [
+      "A tag for the message using the shared key",
+      "A new encryption key",
+      "A compressed message",
+      "A hash of the key"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 87,
+    "question": "What is Diffie-Hellman (DH) primarily used for?",
+    "options": [
+      "Creating digital signatures",
+      "Encrypting large volumes of data",
+      "Establishing secure communications channels by exchanging keys",
+      "Hashing passwords"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 88,
+    "question": "What happens when an attacker sends a fake ciphertext to the receiver?",
+    "options": [
+      "The receiver shuts down",
+      "The receiver decrypts it and obtains some plaintext",
+      "The receiver deletes the key",
+      "The receiver automatically rejects it"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 89,
+    "question": "What is a cryptocurrency?",
+    "options": [
+      "A centralised banking system",
+      "A type of VPN protocol",
+      "A digital currency built on cryptography",
+      "A physical form of money"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 90,
+    "question": "Which of the following is the multiplicative inverse of 10 modulo 15?",
+    "options": [
+      "There is none, since gcd(10, 15) ≠ 1",
+      "5",
+      "1",
+      "10"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 91,
+    "question": "Who can revoke a deployed smart contract?",
+    "options": [
+      "Anyone with the public key",
+      "Any network participant",
+      "Only those with the private key",
+      "Internet service providers"
+    ],
+    "answer": null,
+    "review": "ambiguous",
+    "note": "A deployed smart contract is not generally revocable merely by holding a private key."
+  },
+  {
+    "id": 92,
+    "question": "Why does encryption alone not guarantee integrity?",
+    "options": [
+      "Encryption schemes can be malleable",
+      "Encryption hides the message",
+      "Encryption removes errors",
+      "Encryption always prevents modification"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 93,
+    "question": "Which organization provides recommended cryptographic parameters?",
+    "options": [
+      "ISO",
+      "IEEE",
+      "NIST",
+      "NASA"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 94,
+    "question": "The attack described against pseudorandom implementations is primarily:",
+    "options": [
+      "A hardware attack",
+      "An active attack",
+      "A passive attack",
+      "A physical attack"
+    ],
+    "answer": null,
+    "review": "ambiguous",
+    "note": "Attack described is missing from the question."
+  },
+  {
+    "id": 95,
+    "question": "What is the complexity of the naive modular exponentiation algorithm?",
+    "options": [
+      "Logarithmic in B",
+      "Constant time",
+      "Linear in the magnitude of B",
+      "Quadratic in N"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 96,
+    "question": "Why can deterministic MACs leak information?",
+    "options": [
+      "They encrypt the message",
+      "They require long keys",
+      "They use random keys",
+      "The same message always produces the same tag"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 97,
+    "question": "When is a group called cyclic?",
+    "options": [
+      "When all elements are prime",
+      "When it contains at least one generator",
+      "When it contains exactly two elements",
+      "When it has no identity"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 98,
+    "question": "What is the goal of mining in a Proof-of-Work (PoW) blockchain?",
+    "options": [
+      "To remove blocks",
+      "To assign public keys",
+      "To encrypt all blocks",
+      "To find a nonce that produces a hash with enough leading zeros"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 99,
+    "question": "Which historical example illustrates a chosen-plaintext attack?",
+    "options": [
+      "The Vietnam War",
+      "The Battle of Midway in World War II",
+      "The Cold War",
+      "World War I"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 100,
+    "question": "What cryptographic primitive ensures integrity in symmetric-key systems?",
+    "options": [
+      "Message Authentication Code (MAC)",
+      "Hash compression",
+      "Digital signature",
+      "Public key encryption"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 101,
+    "question": "What does a VPN virtualise?",
+    "options": [
+      "As if the device were within the network of the remote server",
+      "The physical layer",
+      "The application layer",
+      "The user’s operating system"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 102,
+    "question": "Which security protocols are mentioned as later iterations of Wi-Fi Protected Access?",
+    "options": [
+      "Both WPA2 and WPA3",
+      "WPA3",
+      "WPA2",
+      "SSL"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 103,
+    "question": "What property must a group operation satisfy for all elements f,g,hf,g,hf,g,h?",
+    "options": [
+      "Associativity",
+      "Encryption",
+      "Randomness",
+      "Compression"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 104,
+    "question": "How does an active adversary differ from a passive adversary?",
+    "options": [
+      "An active adversary interferes with and alters data",
+      "An active adversary uses symmetric encryption",
+      "An active adversary only monitors traffic",
+      "An active adversary does not affect protocols"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 105,
+    "question": "Why must group operations be efficient in cryptography?",
+    "options": [
+      "Operations must avoid modular arithmetic",
+      "Groups must be infinite",
+      "Cryptographic algorithms must run in polynomial time",
+      "Efficiency is not important"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 106,
+    "question": "What is an IoT device?",
+    "options": [
+      "A physical device with sensors and processing capabilities that connects and exchanges data over a network",
+      "A type of VPN",
+      "A purely software-based application",
+      "A network firewall"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 107,
+    "question": "Why is understanding network protocols important for cryptographers in Australia?",
+    "options": [
+      "It increases encryption speed",
+      "It is vital for securing data in transit and integrating encryption mechanisms",
+      "It replaces the need for cryptographic algorithms",
+      "It is required for hardware development only"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 108,
+    "question": "Why can deterministic encryption never be CPA-secure?",
+    "options": [
+      "It cannot be implemented",
+      "It requires longer keys",
+      "It is too slow",
+      "The same plaintext always produces the same ciphertext"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 109,
+    "question": "Which algorithm is considered the standard for asymmetric encryption?",
+    "options": [
+      "SHA-256",
+      "AES",
+      "RSA",
+      "Blowfish"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 110,
+    "question": "What is a MAC oracle in the security experiment?",
+    "options": [
+      "A system that returns tags for attacker-chosen messages",
+      "A key generator",
+      "A decryption algorithm",
+      "A hash database"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 111,
+    "question": "Why must the modulus be so large in RSA?",
+    "options": [
+      "Because symmetric cryptography is weaker",
+      "Because factoring algorithms are sub-exponential",
+      "Because integers must be large",
+      "Because RSA keys are random"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 112,
+    "question": "How did the Americans confirm the meaning of AF?",
+    "options": [
+      "They intercepted the key",
+      "They sent a message about a water shortage at Midway",
+      "They used a decryptor",
+      "They changed the encryption key"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 113,
+    "question": "Assume for the purposes of this question a digital signature scheme for which the time to sign a 256-bit message is 100 times slower than the time to evaluate SHA-256 on a 512-bit input. Which of the following is true if we want to sign a 500MB message M?",
+    "options": [
+      "We can securely sign M by breaking it into 256-bit chunks, and signing each chunk.",
+      "We can sign M by simply hashing it, and avoid using the digital signature scheme altogether.",
+      "Signing M using the given scheme is not possible, since it only supports 256-bit messages.",
+      "If the hash-and-sign approach is used, then signing M will take roughly the same time as hashing M."
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 114,
+    "question": "What are encryption schemes with this property called?",
+    "options": [
+      "Deterministic encryption schemes",
+      "Authenticated Encryption schemes",
+      "Hash-based encryption",
+      "Compression algorithms"
+    ],
+    "answer": null,
+    "review": "ambiguous",
+    "note": "“This property” is undefined."
+  },
+  {
+    "id": 115,
+    "question": "What is the complexity of the standard grade-school addition algorithm?",
+    "options": [
+      "Constant time",
+      "Cubic time",
+      "Exponential",
+      "Linear in the input length"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 116,
+    "question": "What is a trapdoor one-way function?",
+    "options": [
+      "A hashing algorithm",
+      "A function that is easy to compute in one direction but hard to reverse without additional information",
+      "A function that works only with symmetric keys",
+      "A function that can be reversed easily"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 117,
+    "question": "What is the relationship between Diffie-Hellman (DH) and public key cryptography?",
+    "options": [
+      "DH is used for hashing passwords",
+      "DH is a symmetric encryption algorithm",
+      "DH replaces PKI entirely",
+      "DH and asymmetric cryptography form the basis of public key cryptography"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 118,
+    "question": "What is an example of synergy between symmetric and asymmetric cryptography?",
+    "options": [
+      "Using asymmetric protocols to exchange symmetric keys",
+      "Using symmetric keys for digital signatures",
+      "Replacing symmetric encryption entirely",
+      "Eliminating key exchange protocols"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 119,
+    "question": "How does cryptography enable anonymity in cryptocurrencies?",
+    "options": [
+      "By allowing individuals or organisations to remain anonymous in transactions",
+      "By disabling encryption",
+      "By eliminating blockchain use",
+      "By removing transaction records"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 120,
+    "question": "The running time of the General Number Field Sieve is approximately:",
+    "options": [
+      "Sub-exponential",
+      "Quadratic",
+      "Linear",
+      "Polynomial"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 121,
+    "question": "Digital certificate schemes provide which services?",
+    "options": [
+      "Authentication",
+      "Non-repudiation",
+      "Integrity",
+      "All of the above"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 122,
+    "question": "What is a key requirement for protecting digital secrets?",
+    "options": [
+      "Keys must be public",
+      "Keys should be reused frequently",
+      "Keys and ciphertexts should look indistinguishable from random bits",
+      "Keys must be short"
+    ],
+    "answer": null,
+    "review": "ambiguous",
+    "note": "Question incorrectly generalizes indistinguishability to keys."
+  },
+  {
+    "id": 123,
+    "question": "What can happen without proper key management and lifecycle services?",
+    "options": [
+      "Compliance requirements disappear",
+      "Encryption becomes faster",
+      "Keys no longer require storage",
+      "Strong encryption algorithms can still be compromised"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 124,
+    "question": "Which property of a cryptographic hash function ensures that it is infeasible to produce the same hash from two different inputs?",
+    "options": [
+      "Diffusion",
+      "Pre-image resistance",
+      "Avalanche effect",
+      "Collision resistance"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 125,
+    "question": "What is the complexity of the standard multiplication algorithm?",
+    "options": [
+      "Quadratic in the input length",
+      "Exponential time",
+      "Logarithmic time",
+      "Linear time"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 126,
+    "question": "What is a fundamental aspect of PKI?",
+    "options": [
+      "Digital certificates",
+      "Blockchain validation",
+      "Full disk encryption",
+      "VPN tunnels"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 127,
+    "question": "What does the notation [amod N][a \\mod N][amodN] represent?",
+    "options": [
+      "The quotient of a divided by N",
+      "The remainder when a is divided by N",
+      "The logarithm of a",
+      "The largest multiple of N"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 128,
+    "question": "What is the main challenge in symmetric cryptography?",
+    "options": [
+      "Securely distributing and managing the secret key",
+      "Slow encryption speed",
+      "High hardware requirements",
+      "Complex mathematical computations"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 129,
+    "question": "What does the Mac algorithm output?",
+    "options": [
+      "A tag for the message",
+      "A ciphertext",
+      "A hash of the key",
+      "A key"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 130,
+    "question": "How does TOR enhance anonymity?",
+    "options": [
+      "By increasing bandwidth",
+      "By encrypting data once",
+      "By routing traffic through volunteer-run servers",
+      "By using employer-controlled servers"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 131,
+    "question": "What is the order of a finite group?",
+    "options": [
+      "The number of elements in the group",
+      "The number of operations",
+      "The largest element",
+      "The group modulus"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 132,
+    "question": "What is malleability in encryption schemes?",
+    "options": [
+      "The ability to compress ciphertext",
+      "The ability to shorten the key",
+      "The ability to modify a ciphertext so that the plaintext changes in a predictable way",
+      "The ability to decrypt faster"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 133,
+    "question": "What should happen if an attacker modifies the message or tag?",
+    "options": [
+      "The receiver should decrypt the message",
+      "The key should change automatically",
+      "The receiver should accept the message",
+      "Verification should fail"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 134,
+    "question": "What is a main limitation of a perfectly secret encryption scheme?",
+    "options": [
+      "The key can be reused indefinitely",
+      "The key must be at least as long as the message",
+      "The key can be shorter than the message",
+      "Encryption must be deterministic"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 135,
+    "question": "What type of attacker was assumed in earlier definitions of private-key encryption security?",
+    "options": [
+      "A network administrator",
+      "A fully active attacker",
+      "A passive eavesdropping attacker",
+      "A system designer"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 136,
+    "question": "Generic discrete log algorithms depend mainly on:",
+    "options": [
+      "The modulus value",
+      "The order of the group",
+      "The hash function",
+      "The encryption key"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 137,
+    "question": "What areas will be explored regarding cryptography and intellectual property?",
+    "options": [
+      "Controlling digital rights management",
+      "Preventing reverse engineering and theft of ideas",
+      "All of the above",
+      "Protecting copyright"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 138,
+    "question": "What is the relationship between magnitude and length of an integer?",
+    "options": [
+      "Magnitude is exponential in its length",
+      "Magnitude equals length",
+      "Length is exponential in magnitude",
+      "They are unrelated"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 139,
+    "question": "Why are symmetric algorithms widely used in speed-critical applications?",
+    "options": [
+      "They are faster and have less computational overhead",
+      "They require no key distribution",
+      "They use public key infrastructure",
+      "They provide stronger security than asymmetric algorithms"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 140,
+    "question": "What does a group consist of?",
+    "options": [
+      "A key and a ciphertext",
+      "A hash function and key",
+      "A set of elements and a binary operation",
+      "A modulus and exponent"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 141,
+    "question": "What does the receiver do first after receiving the message?",
+    "options": [
+      "Verifies the tag on the ciphertext",
+      "Generates a new key",
+      "Hashes the message",
+      "Decrypts the ciphertext"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 142,
+    "question": "What does the sender transmit to the receiver in a MAC system?",
+    "options": [
+      "The message and the authentication tag",
+      "Only the ciphertext",
+      "Only the key",
+      "Only the tag"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 143,
+    "question": "Which of the following is an example of a message authentication code used widely in practice?",
+    "options": [
+      "SHA-1.",
+      "AES.",
+      "CBC-mode encryption.",
+      "HMAC"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 144,
+    "question": "Why is knowledge of industry standards and compliance requirements important?",
+    "options": [
+      "Because many organisations require specific network protocols and cryptographic algorithms",
+      "To reduce encryption costs",
+      "To eliminate network layers",
+      "To avoid using TLS"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 145,
+    "question": "Why must elliptic curves be chosen carefully?",
+    "options": [
+      "Some curves are too large",
+      "Some curves are vulnerable to attacks",
+      "Some curves cannot be stored",
+      "Some curves cannot be computed"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 146,
+    "question": "Why can malleability be dangerous in encrypted communication?",
+    "options": [
+      "It slows down encryption",
+      "Attackers can manipulate encrypted transactions or messages",
+      "It increases key size",
+      "It reduces message length"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 147,
+    "question": "What is the role of a nonce in blockchain blocks?",
+    "options": [
+      "To encrypt the data",
+      "To provide randomness and uniqueness in block creation",
+      "To store the previous block",
+      "To increase bandwidth"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 148,
+    "question": "In which of the following scenarios is public-key encryption a better choice than private-key encryption?",
+    "options": [
+      "A user wants to send his credit-card number to a merchant on the web.",
+      "Two police officers want to set up their communication devices to communicate securely before heading out to an operation.",
+      "A user wants to encrypt the contents of her hard drive.",
+      "A general wants to communicate securely with a lieutenant"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 149,
+    "question": "How do data security and privacy compliance regulations relate to key management?",
+    "options": [
+      "They only apply to hardware",
+      "They extend to the management of cryptographic keys",
+      "They exclude cryptographic keys",
+      "They replace encryption algorithms"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 150,
+    "question": "What does this demonstrate about perfect secrecy?",
+    "options": [
+      "Perfect secrecy does not guarantee message integrity",
+      "Perfect secrecy prevents modification",
+      "Perfect secrecy prevents all attacks",
+      "Perfect secrecy ensures authentication"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 151,
+    "question": "Why is understanding wireless threats important for cryptographers and network engineers?",
+    "options": [
+      "To eliminate network segmentation",
+      "To avoid using encryption",
+      "To improve Wi-Fi coverage",
+      "To design and implement effective cryptographic solutions"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 152,
+    "question": "What property requires that each element has an inverse?",
+    "options": [
+      "Every element has another element that produces the identity",
+      "Every element is prime",
+      "Every element equals zero",
+      "Every element is unique"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 153,
+    "question": "What must the attacker determine in the CPA experiment?",
+    "options": [
+      "The encryption algorithm",
+      "The value of the key",
+      "The length of the message",
+      "Which of the two messages was encrypted"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 154,
+    "question": "What other important group class is used in cryptography?",
+    "options": [
+      "Matrix groups",
+      "Boolean groups",
+      "Polynomial rings",
+      "Elliptic curve groups"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 155,
+    "question": "Why is cryptographic knowledge important for Ethernet?",
+    "options": [
+      "To reduce packet size",
+      "To replace physical cables",
+      "To prevent data breaches and eavesdropping",
+      "To improve bandwidth"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 156,
+    "question": "Why are standard error correction techniques not sufficient for integrity?",
+    "options": [
+      "They require encryption",
+      "They increase key length",
+      "They protect only against random errors, not malicious modifications",
+      "They reduce bandwidth"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 157,
+    "question": "Why must the forged message be new?",
+    "options": [
+      "Otherwise the attacker could simply reuse a tag obtained from the oracle",
+      "Because keys change automatically",
+      "Because encryption prevents reuse",
+      "Because tags expire immediately"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 158,
+    "question": "When does the receiver decrypt the ciphertext?",
+    "options": [
+      "Only if tag verification succeeds",
+      "Only if the attacker modifies the message",
+      "Always decrypt first",
+      "Before verification"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 159,
+    "question": "What is the main idea of multiple-message secrecy?",
+    "options": [
+      "The attacker observes several encrypted messages",
+      "Only one message is transmitted",
+      "The key is used only once",
+      "Messages are not encrypted"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 160,
+    "question": "Which of the following would NOT be a secure way for a receiver to distribute her key for a public-key encryption scheme? (Assume a passive, eavesdropping attacker here.)",
+    "options": [
+      "Post the private key on one's webpage.",
+      "Put the public key into a public directory.",
+      "Email the public key to the other party upon request.",
+      "Post the public key on one's webpage."
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 161,
+    "question": "Can basic arithmetic operations be computed efficiently?",
+    "options": [
+      "Only subtraction is efficient",
+      "Yes, addition, subtraction, multiplication, and division can be done efficiently",
+      "No arithmetic operations are efficient",
+      "Only addition is efficient"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 162,
+    "question": "What is the defining characteristic of a passive attack?",
+    "options": [
+      "The adversary observes communication without interfering",
+      "The adversary blocks the communication channel",
+      "The adversary alters transmitted data",
+      "The adversary replaces encryption keys"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 163,
+    "question": "Assume for the purposes of this question a public-key encryption scheme for which the time to encrypt a 128-bit message is 100 times slower than the time to compute one AES evaluation. Which of the following is true if we want to encrypt a 100MB message MMM?",
+    "options": [
+      "Public-key encryption of M using the given scheme is going to be only about 10 times slower than private-key encryption of M, because for secure private-key encryption AES would have to be used in a chaining mode of operation.",
+      "Public-key encryption of M using the given scheme is inherently going to be 100 times slower than private-key encryption of M.",
+      "If hybrid encryption is used, then public-key encryption of M will take roughly the same time as private-key encryption of M.",
+      "Public-key encryption of M is not possible with the given scheme, since the scheme only supports 128-bit messages."
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 164,
+    "question": "What organisation is mentioned as guiding the security of payment card data?",
+    "options": [
+      "VPN Consortium",
+      "ISO",
+      "PCI",
+      "TLS Authority"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 165,
+    "question": "Why can't MACs prevent replay attacks?",
+    "options": [
+      "MAC verification algorithms are stateless",
+      "MAC keys are public",
+      "MAC tags are encrypted",
+      "MAC algorithms are probabilistic"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 166,
+    "question": "In algorithmic number theory, what does “easy” typically mean?",
+    "options": [
+      "Solvable manually",
+      "Solvable in polynomial time",
+      "Solvable in exponential time",
+      "Solvable in constant time"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 167,
+    "question": "Let G be a function mapping n-bit inputs to 2n-bit outputs. Which of the following is true of the pseudo one-time pad encryption scheme based on G? (Check all that apply.)",
+    "options": [
+      "The scheme can be used securely to encrypt multiple messages using the same key.",
+      "The scheme is computationally secret if G is a pseudorandom generator.",
+      "The key space of the scheme is at least as large as the message space.",
+      "The scheme is perfectly secret."
+    ],
+    "answer": null,
+    "review": "ambiguous",
+    "note": "Multiple-selection wording; B is supported, but form is not single-choice."
+  },
+  {
+    "id": 168,
+    "question": "What is a cyclic group?",
+    "options": [
+      "A group that has an element whose powers generate all elements of the group",
+      "A group where elements repeat randomly",
+      "A group with only one element",
+      "A group without inverses"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 169,
+    "question": "What is the relationship between malleability and CCA-security?",
+    "options": [
+      "Malleability has no effect on security",
+      "Malleability increases security",
+      "If a scheme is malleable, it cannot be CCA-secure",
+      "Malleability is required for encryption"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 170,
+    "question": "What does copyright protection prevent?",
+    "options": [
+      "Legal action",
+      "Sharing ideas voluntarily",
+      "Unauthorised use, reproduction, or distribution of a work",
+      "Encryption"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 171,
+    "question": "What challenge do IoT devices present?",
+    "options": [
+      "Lack of sensors",
+      "Excessive computational power",
+      "Balancing secure data handling with minimising computational and power requirements",
+      "No need for encryption"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 172,
+    "question": "Which was the first attempt to secure wireless channels mentioned in the text?",
+    "options": [
+      "WPA3",
+      "WEP",
+      "TLS",
+      "WPA2"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 173,
+    "question": "What is a generator of a group?",
+    "options": [
+      "An element equal to the identity",
+      "The largest element in the group",
+      "A random group element",
+      "An element whose powers produce every element of the group"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 174,
+    "question": "What is the order of this subgroup?",
+    "options": [
+      "p−1",
+      "p",
+      "q",
+      "t"
+    ],
+    "answer": null,
+    "review": "ambiguous",
+    "note": "Subgroup is not defined."
+  },
+  {
+    "id": 175,
+    "question": "Why has number theory not been needed in the course until this point?",
+    "options": [
+      "Number theory is only used in hashing",
+      "Number theory is unnecessary in computer science",
+      "Private-key cryptography can be built without number theory",
+      "Number theory is not related to cryptography"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 176,
+    "question": "How does cryptographic protection encourage innovation?",
+    "options": [
+      "By increasing public access to proprietary information",
+      "By reducing development costs",
+      "By creating trust and reducing fear of compromise or theft",
+      "By eliminating competition"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 177,
+    "question": "What is copyright?",
+    "options": [
+      "A type of encryption",
+      "A digital certificate",
+      "A network security protocol",
+      "A legal mechanism that allows creators to exclusively use and distribute their original works"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 178,
+    "question": "In algorithm analysis, what is the input length of an integer?",
+    "options": [
+      "The number of digits in base 10",
+      "The length of its binary representation",
+      "The magnitude of the number",
+      "The decimal representation"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 179,
+    "question": "What is one example of an IoT device in a household?",
+    "options": [
+      "Soil moisture sensor",
+      "CANBUS controller",
+      "Ethernet switch",
+      "Smart thermostat"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 180,
+    "question": "Cryptocurrencies are built on which technology?",
+    "options": [
+      "VPN infrastructure",
+      "Ethernet",
+      "Firewall systems",
+      "Blockchain technology"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 181,
+    "question": "What happens when an attacker modifies a ciphertext during transmission?",
+    "options": [
+      "The receiver decrypts the modified ciphertext and obtains a modified plaintext",
+      "The message is deleted",
+      "The sender is notified immediately",
+      "The receiver automatically rejects the message"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 182,
+    "question": "What happens after the attacker chooses two messages m0​ and m1​?",
+    "options": [
+      "One of them is encrypted randomly",
+      "The messages are transmitted in plaintext",
+      "The key is changed",
+      "Both messages are encrypted"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 183,
+    "question": "What does the threat model describe?",
+    "options": [
+      "The key size",
+      "The algorithm speed",
+      "The message length",
+      "The capabilities of the attacker"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 184,
+    "question": "What happens to B during each loop iteration?",
+    "options": [
+      "It becomes negative",
+      "It remains unchanged",
+      "It is reduced by at least half",
+      "It doubles"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 185,
+    "question": "What type of attack is not prevented by MACs?",
+    "options": [
+      "Ciphertext attacks",
+      "Replay attacks",
+      "Timing attacks",
+      "Brute-force attacks"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 186,
+    "question": "Why is DDH considered a stronger assumption than CDH?",
+    "options": [
+      "Because DDH uses addition",
+      "Because CDH is easier",
+      "Because solving CDH automatically solves DDH",
+      "Because DDH uses fewer inputs"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 187,
+    "question": "What property is required for CPA-secure encryption?",
+    "options": [
+      "Randomized encryption",
+      "Long keys",
+      "Deterministic encryption",
+      "Hash functions"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 188,
+    "question": "What information might leak if the same message is sent twice?",
+    "options": [
+      "The plaintext length only",
+      "The decryption key",
+      "The encryption key",
+      "An attacker can detect that the same message was sent again"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 189,
+    "question": "What is the main goal of message integrity?",
+    "options": [
+      "Ensuring that the message is compressed",
+      "Ensuring that a received message came from the intended sender and was not modified",
+      "Ensuring that the key is hidden",
+      "Ensuring that the message is encrypted"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 190,
+    "question": "Why is modular exponentiation important in cryptography?",
+    "options": [
+      "It is used in many cryptographic algorithms",
+      "It encrypts passwords",
+      "It generates keys automatically",
+      "It compresses messages"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 191,
+    "question": "Assume the Diffie-Hellman protocol is run by two parties in the subgroup of ℤ*₂₃ generated by 2. (This subgroup has order 11.) If the first party chooses private exponent 3 and the second chooses private exponent 10, which of the following characterizes the execution of the protocol in this case?",
+    "options": [
+      "The first party sends 8, the second party sends 12, and they share the key 3.",
+      "The first party sends 8, the second party sends 1, and they share the key 1.",
+      "The first party sends 8, the second party sends 12, and they share the key 20.",
+      "The first party sends 3, the second party sends 10, and they share the key 11."
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 192,
+    "question": "What role does cryptography play in wireless security?",
+    "options": [
+      "It replaces network protocols",
+      "It removes the need for firewalls",
+      "It increases radio signal strength",
+      "It ensures confidentiality and authenticity through encryption and authentication"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 193,
+    "question": "What is the purpose of introducing the concept of a group in cryptography?",
+    "options": [
+      "To describe mathematical structures used in cryptographic algorithms",
+      "To replace modular arithmetic",
+      "To simplify encryption keys",
+      "To compress encrypted data"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 194,
+    "question": "How many layers does the OSI model consist of?",
+    "options": [
+      "7",
+      "4",
+      "6",
+      "5"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 195,
+    "question": "What is another application of MACs over time?",
+    "options": [
+      "Generating digital signatures",
+      "Creating passwords",
+      "Encrypting databases",
+      "Authenticating web cookies"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 196,
+    "question": "What property must the MAC provide?",
+    "options": [
+      "Random encryption",
+      "Perfect secrecy",
+      "Compression",
+      "Integrity protection (secure MAC)"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 197,
+    "question": "What property does the combination achieve?",
+    "options": [
+      "Only compression",
+      "Only authentication",
+      "Only secrecy",
+      "Both secrecy and integrity"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 198,
+    "question": "What is a replay attack?",
+    "options": [
+      "Resending a previously valid message and tag",
+      "Deleting messages",
+      "Guessing the key",
+      "Modifying ciphertext bits"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 199,
+    "question": "Why are prime-order groups preferred in cryptography?",
+    "options": [
+      "They require fewer bits",
+      "They remove inverses",
+      "They remove modular arithmetic",
+      "Discrete log problems are harder in prime-order groups"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 200,
+    "question": "What code name did the Japanese use for the target location?",
+    "options": [
+      "JP",
+      "AF",
+      "ZX",
+      "MK"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 201,
+    "question": "What does the Vrfy algorithm output?",
+    "options": [
+      "A hash value",
+      "The secret key",
+      "1 for valid tag and 0 for invalid tag",
+      "A ciphertext"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 202,
+    "question": "What does this mean for elliptic curve security?",
+    "options": [
+      "They require larger keys",
+      "They require hashing",
+      "They achieve high security with smaller parameters",
+      "They remove randomness"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 203,
+    "question": "At which OSI layer do VPNs operate?",
+    "options": [
+      "Physical layer",
+      "Network layer (Layer 3)",
+      "Data link layer",
+      "Application layer"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 204,
+    "question": "When do smart contracts execute?",
+    "options": [
+      "At random intervals",
+      "When a user manually approves them",
+      "When predetermined conditions are met",
+      "When a firewall allows traffic"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 205,
+    "question": "What is the second limitation of perfect secrecy?",
+    "options": [
+      "A key can encrypt unlimited messages",
+      "The key must change after each bit",
+      "The key does not affect security",
+      "A key can be securely used to encrypt only one message"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 206,
+    "question": "The president and vice president of a company want to communicate while ensuring integrity of their communication. Which of the following is the best cryptographic approach to address this problem?",
+    "options": [
+      "Use a CPA-secure private-key encryption scheme, with the key shared between them, and encrypt each message they send.",
+      "Use a digital signature scheme, with the public key known to everyone, and sign each message they send.",
+      "Use a message authentication code, with the key made public, and generate a tag for each message they send.",
+      "Use a message authentication code, with the key shared between them, and generate a tag for each message they send."
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 207,
+    "question": "What notation is commonly used for group operations?",
+    "options": [
+      "Polynomial notation",
+      "Additive notation or multiplicative notation",
+      "Binary notation",
+      "Hash notation"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 208,
+    "question": "What does a hash function help verify?",
+    "options": [
+      "IP address validity",
+      "Integrity of data",
+      "Physical hardware",
+      "Network speed"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 209,
+    "question": "Why is Encrypt-then-Authenticate considered a sound construction?",
+    "options": [
+      "It removes the need for MAC",
+      "Any CPA-secure encryption and secure MAC can be safely combined",
+      "It requires fewer keys",
+      "It reduces ciphertext size"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 210,
+    "question": "What is the role of the OSI model?",
+    "options": [
+      "It defines real-world implementation of protocols exactly",
+      "It serves as a conceptual framework for understanding network communication",
+      "It encrypts data automatically",
+      "It replaces TCP/IP"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 211,
+    "question": "How can replay attacks be prevented?",
+    "options": [
+      "By encrypting the message",
+      "By using higher-level protocol mechanisms such as counters or timestamps",
+      "By increasing key size",
+      "By shortening the tag"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 212,
+    "question": "What is the significance of key stretching in cryptography?",
+    "options": [
+      "It involves compressing data to save storage space.",
+      "Increases the randomness of symmetric keys.",
+      "Enhances password security by making it computationally expensive to brute-force.",
+      "Reduces the key size to improve system performance."
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 213,
+    "question": "In a cyclic group of prime order, which elements are generators?",
+    "options": [
+      "Only prime elements",
+      "Only half of the elements",
+      "Only the identity",
+      "Every element except the identity"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 214,
+    "question": "What will be covered in this section regarding transactions?",
+    "options": [
+      "How to centralise cryptocurrency systems",
+      "How to remove cryptography",
+      "How transactions are stored on the blockchain",
+      "How to disable mining"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 215,
+    "question": "Why should cryptographers understand the application of cryptography in diverse environments?",
+    "options": [
+      "To eliminate network protocols",
+      "To increase hardware performance",
+      "To reduce device costs only",
+      "Because data and communication must be secured in different environments"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 216,
+    "question": "How does transparency in public blockchains benefit smart contracts?",
+    "options": [
+      "It increases impersonation risk",
+      "It hides contract terms",
+      "It eliminates execution conditions",
+      "It fosters trust and reduces disputes"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 217,
+    "question": "Which cryptographic concept will be introduced next using these ideas?",
+    "options": [
+      "AES encryption",
+      "RSA problem",
+      "SHA hashing",
+      "Stream ciphers"
+    ],
+    "answer": null,
+    "review": "ambiguous",
+    "note": "The preceding ideas are missing."
+  },
+  {
+    "id": 218,
+    "question": "What are the three main components that work together in a blockchain?",
+    "options": [
+      "Blocks, routers, firewalls",
+      "Blocks, nodes, and consensus protocols",
+      "Hashes, passwords, and MAC addresses",
+      "Keys, certificates, and VPNs"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 219,
+    "question": "Why is the naive exponentiation algorithm inefficient?",
+    "options": [
+      "It performs B multiplications",
+      "It requires hashing",
+      "It requires recursion",
+      "It requires division"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 220,
+    "question": "For which area of cryptography is number theory mainly required?",
+    "options": [
+      "Block ciphers",
+      "Symmetric encryption only",
+      "Stream ciphers",
+      "Public-key cryptography"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 221,
+    "question": "When is the attacker considered successful?",
+    "options": [
+      "When they find the key",
+      "When they correctly guess which message was encrypted",
+      "When they decrypt the message",
+      "When they gain system access"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 222,
+    "question": "Why must CANBUS/MODBUS and RS485 be secured in industrial contexts?",
+    "options": [
+      "To remove network monitoring",
+      "To prevent tampering, unauthorised access, and data manipulation",
+      "To eliminate automation",
+      "To increase hardware costs"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 223,
+    "question": "What determines the security of digital signatures according to the text?",
+    "options": [
+      "The browser used",
+      "The expiry date of the certificate",
+      "The size of the symmetric key",
+      "The difficulty of finding an equivalent message and signature pair verified by the public key"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 224,
+    "question": "What is a smart contract?",
+    "options": [
+      "A legal document stored offline",
+      "A centralised banking contract",
+      "A program stored on a blockchain containing the terms of an agreement",
+      "A VPN configuration"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 225,
+    "question": "What happens if an adversary can predict PRNG outputs?",
+    "options": [
+      "The protocol becomes more secure",
+      "The keys become longer",
+      "The randomness of cryptographic protocols is undermined",
+      "Encryption speed improves"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 226,
+    "question": "What capability do commercial VPNs provide regarding IP addresses?",
+    "options": [
+      "They prevent encryption",
+      "They permanently remove IP addresses",
+      "They assign multiple public keys",
+      "They conceal a user's IP address"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 227,
+    "question": "How do VPNs protect data during transmission?",
+    "options": [
+      "By removing IP addresses",
+      "By using encryption and tunnelling",
+      "By using public servers only",
+      "By disabling network monitoring"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 228,
+    "question": "What happens if an attacker injects a new ciphertext?",
+    "options": [
+      "The receiver ignores the message",
+      "The receiver changes the key",
+      "The message is accepted",
+      "The receiver outputs an error with overwhelming probability"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 229,
+    "question": "Digital signatures are described as the asymmetric analogue of what?",
+    "options": [
+      "Public keys",
+      "Certificates",
+      "Message authentication codes (MACs)",
+      "Hash functions"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 230,
+    "question": "At which OSI layer does TCP operate?",
+    "options": [
+      "Transport layer",
+      "Network layer",
+      "Session layer",
+      "Application layer"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 231,
+    "question": "Why are elliptic curve groups popular?",
+    "options": [
+      "They require no keys",
+      "They provide the same security with smaller parameters",
+      "They remove discrete logs",
+      "They avoid modular arithmetic"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 232,
+    "question": "What are generic algorithms for discrete logarithms?",
+    "options": [
+      "Algorithms that work only for RSA",
+      "Algorithms for factoring",
+      "Algorithms for symmetric encryption",
+      "Algorithms that work for any group without using its structure"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 233,
+    "question": "What does the One-Time Pad example demonstrate?",
+    "options": [
+      "Perfect secrecy guarantees integrity",
+      "Perfect secrecy does not guarantee non-malleability",
+      "Perfect secrecy prevents attacks completely",
+      "Perfect secrecy requires authentication"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 234,
+    "question": "What keys are shared between sender and receiver in the combined scheme?",
+    "options": [
+      "Three independent keys",
+      "One key for hashing only",
+      "One key for encryption and one key for authentication",
+      "One key for encryption only"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 235,
+    "question": "How does a blockchain ensure transparency?",
+    "options": [
+      "By hiding data",
+      "By restricting node access",
+      "By encrypting all data permanently",
+      "By making its contents open to any viewer"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 236,
+    "question": "What additional capability does a CCA attacker have compared to a CPA attacker?",
+    "options": [
+      "Control over network routing",
+      "Access to the secret key",
+      "Control over the encryption algorithm",
+      "Access to a decryption oracle"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 237,
+    "question": "What is the primary purpose of using a one-way hash function in information security?",
+    "options": [
+      "Encrypting data for confidentiality",
+      "Sharing secrets securely",
+      "Ensuring data integrity",
+      "Reversing encryption processes"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 238,
+    "question": "How does encryption help safeguard intellectual assets?",
+    "options": [
+      "By removing ownership rights",
+      "By making them publicly accessible",
+      "By preventing creators from sharing ideas",
+      "By making it extremely challenging for unauthorised individuals to access or tamper with them"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 239,
+    "question": "How are blocks linked together in a blockchain?",
+    "options": [
+      "By IP addresses",
+      "By cryptographically linking each block to the previous one",
+      "By VPN tunnels",
+      "By MAC addresses"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 240,
+    "question": "What probability of success should the attacker have in a secure MAC?",
+    "options": [
+      "Always succeed",
+      "Only negligible probability",
+      "Exactly 50%",
+      "At least 75%"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 241,
+    "question": "What is a key feature of asymmetric cryptography?",
+    "options": [
+      "It is faster than symmetric cryptography",
+      "It uses a public key for encryption and a private key for decryption",
+      "It requires a pre-shared secret key",
+      "It uses the same key for encryption and decryption"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 242,
+    "question": "What does an employer-provided VPN allow an employee to do?",
+    "options": [
+      "Avoid auditing requirements",
+      "Access internal company data from home",
+      "Share internal data with the public internet",
+      "Disable company monitoring"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 243,
+    "question": "What does a group generation algorithm output?",
+    "options": [
+      "Only random numbers",
+      "Only a modulus",
+      "Only a key",
+      "A group description, its order, and a generator"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 244,
+    "question": "What does the Gen algorithm do?",
+    "options": [
+      "Generates the message",
+      "Generates ciphertext",
+      "Generates the secret key",
+      "Generates tags only"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 245,
+    "question": "Why is this subgroup cyclic?",
+    "options": [
+      "Because groups of prime order are always cyclic",
+      "Because inverses exist",
+      "Because multiplication is associative",
+      "Because ppp is prime"
+    ],
+    "answer": null,
+    "review": "ambiguous",
+    "note": "Subgroup context is missing."
+  },
+  {
+    "id": 246,
+    "question": "What does the security goal describe in a cryptographic definition?",
+    "options": [
+      "How the encryption algorithm works",
+      "How messages are transmitted",
+      "How the key is generated",
+      "What security property must be achieved or what the attacker must not learn"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 247,
+    "question": "What is the attacker allowed to do in the CPA model?",
+    "options": [
+      "Control the key generation algorithm",
+      "Modify the key",
+      "Obtain the secret key",
+      "Request encryption of messages of their choice"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 248,
+    "question": "What distinguishes an active attacker from a passive one?",
+    "options": [
+      "The attacker knows the secret key",
+      "The attacker only observes traffic",
+      "The attacker can modify or inject messages into the communication channel",
+      "The attacker can disable encryption"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 249,
+    "question": "What is the primary goal of cryptography in protecting intellectual property?",
+    "options": [
+      "To increase internet speed",
+      "To replace legal protections",
+      "To eliminate copyright laws",
+      "To protect confidentiality and integrity of sensitive information"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 250,
+    "question": "What is an example of IoT use in agriculture mentioned in the text?",
+    "options": [
+      "Smart refrigerator",
+      "Firewall appliance",
+      "Soil moisture sensors placed throughout a crop field",
+      "VPN server"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 251,
+    "question": "What is the most appropriate cryptographic primitive to use if an individual wants to ensure confidentiality of the files stored on her hard drive?",
+    "options": [
+      "Public-key encryption.",
+      "Message authentication code.",
+      "Pseudorandom function/block cipher.",
+      "Private-key encryption."
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 252,
+    "question": "Both VPNs and TOR allow users to:",
+    "options": [
+      "Eliminate encryption entirely",
+      "Encrypt communications over insecure networks",
+      "Replace firewalls",
+      "Increase download speed"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 253,
+    "question": "How does automation improve existing processes?",
+    "options": [
+      "By replacing intermediaries and reducing delays",
+      "By increasing manual oversight",
+      "By centralising authority",
+      "By removing cryptography"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 254,
+    "question": "Which principle of information security ensures that data remains accurate and trustworthy throughout its lifecycle?",
+    "options": [
+      "Availability",
+      "Integrity",
+      "Confidentiality",
+      "Non-repudiation"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 255,
+    "question": "Does MAC require message secrecy?",
+    "options": [
+      "No, the message may be sent in the clear",
+      "Yes, messages must always be encrypted",
+      "Yes, encryption must always be applied",
+      "Yes, secrecy is required"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 256,
+    "question": "Why cannot the pseudo one-time pad securely encrypt multiple messages?",
+    "options": [
+      "The pseudorandom generator is too slow",
+      "Encryption becomes impossible",
+      "Reusing the same key for multiple messages enables attacks",
+      "The key becomes longer"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 257,
+    "question": "Why do we need to understand the exact difficulty of factoring?",
+    "options": [
+      "To determine appropriate security parameters",
+      "To simplify protocols",
+      "To avoid modular arithmetic",
+      "To reduce encryption time"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 258,
+    "question": "What idea improves modular exponentiation efficiency?",
+    "options": [
+      "Repeated subtraction",
+      "Random multiplication",
+      "Repeated squaring",
+      "Prime factorization"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 259,
+    "question": "What does CPA-security mean?",
+    "options": [
+      "Security against Chosen Plaintext Attacks",
+      "Security against brute-force attacks",
+      "Security against timing attacks",
+      "Security against memory attacks"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 260,
+    "question": "Assume the \"plain\" RSA signature scheme, with public key (N=55,e=3)(N = 55, e = 3)(N=55,e=3). Which of the following verifies correctly as the signature on the message m=17m = 17m=17?",
+    "options": [
+      "4",
+      "43",
+      "7",
+      "8"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 261,
+    "question": "Specialized discrete logarithm algorithms exploit:",
+    "options": [
+      "Randomness",
+      "The structure of specific groups",
+      "Symmetric ciphers",
+      "Encryption keys"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 262,
+    "question": "In the CCA experiment, what restriction is placed on the attacker?",
+    "options": [
+      "The attacker cannot request decryption of the challenge ciphertext",
+      "The attacker cannot observe ciphertext",
+      "The attacker cannot request encryption",
+      "The attacker cannot send messages"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 263,
+    "question": "What does HTTPS represent?",
+    "options": [
+      "HTTP without encryption",
+      "HTTP over TCP only",
+      "HTTP over SSH",
+      "HTTP over TLS/SSL"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 264,
+    "question": "What is the security goal for MACs?",
+    "options": [
+      "Ciphertext indistinguishability",
+      "Perfect secrecy",
+      "Existential unforgeability",
+      "Key secrecy"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 265,
+    "question": "What is the defining characteristic of symmetric cryptography?",
+    "options": [
+      "It uses a single secret key for both encryption and decryption",
+      "It uses two different keys for encryption and decryption",
+      "It does not require key management",
+      "It uses only public keys"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 266,
+    "question": "What must cryptographers consider when analysing real-world cryptographic systems?",
+    "options": [
+      "Physical hardware design",
+      "Interactions between cryptography and network protocols",
+      "Only key length",
+      "Only encryption strength"
+    ],
+    "answer": 1,
+    "review": "reviewed"
+  },
+  {
+    "id": 267,
+    "question": "What is the primary purpose of wireless security?",
+    "options": [
+      "To eliminate the need for encryption",
+      "To increase wireless speed",
+      "To safeguard wireless networks and devices from unauthorised access and security threats",
+      "To replace wired networks"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 268,
+    "question": "What makes asymmetric cryptography suitable for exchanging keys securely?",
+    "options": [
+      "It uses symmetric encryption internally",
+      "It avoids the use of encryption",
+      "It allows keys to be exchanged in the presence of eavesdroppers",
+      "It requires a physical meeting"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 269,
+    "question": "Which encryption algorithm is primarily used for securing online communications and is based on public key cryptography?",
+    "options": [
+      "RSA",
+      "Blowfish",
+      "Twofish",
+      "Data Encryption Standard (DES)"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 270,
+    "question": "When does the attacker succeed in the Forge experiment?",
+    "options": [
+      "When it produces a valid tag for a message not previously queried",
+      "When it blocks communication",
+      "When it learns the key",
+      "When it encrypts a message"
+    ],
+    "answer": 0,
+    "review": "reviewed"
+  },
+  {
+    "id": 271,
+    "question": "Which of the following is the correct order of OSI layers from 1 to 7?",
+    "options": [
+      "Application, Presentation, Session, Transport, Network, Data Link, Physical",
+      "Physical, Network, Data Link, Transport, Application, Session, Presentation",
+      "Physical, Data Link, Network, Transport, Session, Presentation, Application",
+      "Network, Transport, Session, Application, Data Link, Physical, Presentation"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 272,
+    "question": "How can smart contracts be used in financial services?",
+    "options": [
+      "To remove blockchain",
+      "To eliminate intermediaries without conditions",
+      "For automated payments, lending, and escrow services",
+      "To disable payments"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 273,
+    "question": "Why do IoT devices require strong cryptographic protocols?",
+    "options": [
+      "To eliminate network transmission",
+      "To increase sensor accuracy",
+      "To protect sensitive information and ensure data integrity",
+      "To reduce processing speed"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 274,
+    "question": "Why is CPA-security considered a minimal requirement in modern cryptography?",
+    "options": [
+      "It reduces computations",
+      "It requires short keys",
+      "It protects even when attackers can influence the encrypted messages",
+      "It makes encryption deterministic"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 275,
+    "question": "What does the algorithm return when B becomes zero?",
+    "options": [
+      "The value of A",
+      "The value of B",
+      "The modulus N",
+      "The final value stored in T"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  },
+  {
+    "id": 276,
+    "question": "What does the sender transmit in this approach?",
+    "options": [
+      "Plaintext and ciphertext",
+      "Only tag",
+      "Ciphertext and tag computed over the ciphertext",
+      "Only ciphertext"
+    ],
+    "answer": 2,
+    "review": "reviewed"
+  },
+  {
+    "id": 277,
+    "question": "Why must a cryptographer understand key management and lifecycle services?",
+    "options": [
+      "To increase encryption speed",
+      "To eliminate the need for compliance",
+      "To reduce hardware costs",
+      "Because they are essential for ensuring security and integrity of cryptographic systems"
+    ],
+    "answer": 3,
+    "review": "reviewed"
+  }
+]
