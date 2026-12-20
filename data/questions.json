@@ -9,7 +9,8 @@
       "Yes, modular addition, subtraction, and multiplication are efficient"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "При сложении, вычитании и умножении по модулю N результат можно сразу привести к остатку от деления на N. Эти операции выполняются за полиномиальное время от длины чисел."
   },
   {
     "id": 2,
@@ -22,7 +23,8 @@
     ],
     "answer": null,
     "review": "ambiguous",
-    "note": "A misleading premise: smart contracts are not universally permissioned."
+    "note": "A misleading premise: smart contracts are not universally permissioned.",
+    "explanation": "Цифровые подписи подтверждают, кто отправил транзакцию, а хеши и консенсус помогают защитить код и состояние контракта. Создавать контракты в публичном блокчейне обычно могут не только заранее авторизованные лица, поэтому ни один вариант не универсален."
   },
   {
     "id": 3,
@@ -34,7 +36,8 @@
       "The plaintext disappears"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В одноразовом блокноте C = M XOR K. Если изменить биты C, при расшифровании изменятся ровно соответствующие биты M. Сам ключ при этом не меняется."
   },
   {
     "id": 4,
@@ -46,7 +49,8 @@
       "Reduce message size"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Шифрование скрывает содержание, а аутентификация позволяет обнаружить изменение сообщения. Вместе они обеспечивают конфиденциальность и целостность."
   },
   {
     "id": 5,
@@ -58,7 +62,8 @@
       "Network speed"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Ключи открывают доступ к защищённым данным. Даже сильный алгоритм бесполезен, если ключ украден, потерян или используется не по назначению."
   },
   {
     "id": 6,
@@ -70,7 +75,8 @@
       "By demonstrating they are authorised to make transactions with funds on the account"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Владелец подтверждает право распоряжаться средствами цифровой подписью, которую способен создать с соответствующим приватным ключом. Раскрывать сам ключ не нужно."
   },
   {
     "id": 7,
@@ -82,7 +88,8 @@
       "Multiply the result by X and reduce mod N"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В алгоритме быстрого возведения в степень нечётный показатель содержит единицу в младшем бите. Поэтому текущий результат умножают на X и берут остаток по модулю N."
   },
   {
     "id": 8,
@@ -94,7 +101,8 @@
       "Attackers cannot modify keys"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Аутентифицированное шифрование защищает конфиденциальность и проверяет подлинность шифротекста. Новый поддельный шифротекст должен отклоняться с подавляющей вероятностью."
   },
   {
     "id": 9,
@@ -106,7 +114,8 @@
       "Euclidean algorithm"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "General Number Field Sieve (GNFS) — наиболее эффективный известный классический алгоритм разложения произвольных больших целых чисел общего вида. Для чисел особой формы существуют специальные методы."
   },
   {
     "id": 10,
@@ -118,7 +127,8 @@
       "Deterministic security"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Если CPA-защищённое шифрование дополнить надёжной проверкой подлинности шифротекста, противник не сможет использовать подделки для получения полезной информации из расшифрования. Это даёт CCA-защиту при корректной конструкции."
   },
   {
     "id": 11,
@@ -130,7 +140,8 @@
       "They are symmetric algorithms"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Для подходящих эллиптических кривых не известны существенно более эффективные классические методы решения дискретного логарифма, чем общие групповые алгоритмы. Это позволяет применять меньшие ключи."
   },
   {
     "id": 12,
@@ -142,7 +153,8 @@
       "A centralised database"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Блокчейн — распределённый реестр: записи собраны в блоки, связанные криптографически, а участники согласуют их состояние консенсусом."
   },
   {
     "id": 13,
@@ -154,7 +166,8 @@
       "The attacker cannot see ciphertext"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Экзистенциальная неподделываемость означает, что даже при наличии тегов для выбранных сообщений злоумышленник практически не может создать действительный тег для нового сообщения."
   },
   {
     "id": 14,
@@ -166,7 +179,8 @@
       "CCA-secure schemes are non-malleable"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "CCA-безопасность требует неразличимости сообщений даже при доступе к допустимым запросам расшифрования. Предсказуемая модификация шифротекста нарушала бы это требование."
   },
   {
     "id": 15,
@@ -178,7 +192,8 @@
       "To convert plaintext to binary code"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Блочный шифр преобразует блок фиксированной длины с помощью секретного ключа. Для длинных сообщений применяют режим работы блочного шифра."
   },
   {
     "id": 16,
@@ -190,7 +205,8 @@
       "If G is a pseudorandom generator, then Π is perfectly secret."
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Псевдослучайный генератор G растягивает короткий секретный ключ до потока битов, вычислительно неотличимого от случайного. Поэтому схема даёт вычислительную, а не совершенную секретность."
   },
   {
     "id": 17,
@@ -202,7 +218,8 @@
       "The tag cannot be verified"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Если тег вычисляется по открытому тексту отдельно от шифрования, он может показать, что два скрытых сообщения одинаковы. Это нарушает требование конфиденциальности."
   },
   {
     "id": 18,
@@ -214,7 +231,8 @@
       "In a central bank database"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Транзакции записываются в блоки распределённого реестра. Криптографические ссылки подтверждают связь блоков между собой."
   },
   {
     "id": 19,
@@ -226,7 +244,8 @@
       "An algorithm that computes a numerical value representing a file or message"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Хеш-функция преобразует вход произвольной длины в дайджест фиксированной длины. Он служит компактным представлением данных, но не является обратимым шифрованием."
   },
   {
     "id": 20,
@@ -238,7 +257,8 @@
       "Digital signatures"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "При полном шифровании диска один секретный ключ позволяет быстро шифровать и расшифровывать большие объёмы данных. Это типичная задача симметричной криптографии."
   },
   {
     "id": 21,
@@ -250,7 +270,8 @@
       "Decryption fails completely"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "При XOR-шифровании каждый бит шифротекста отвечает за один бит открытого текста. Изменение одного бита C меняет ровно этот бит M."
   },
   {
     "id": 22,
@@ -262,7 +283,8 @@
       "It increases speed"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Случайность или уникальный nonce позволяют получать разные шифротексты даже для одинакового сообщения, не раскрывая наблюдателю факт повторения."
   },
   {
     "id": 23,
@@ -274,7 +296,8 @@
       "Firewalls"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Криптографические хеши, цифровые подписи и протокол консенсуса затрудняют несанкционированное изменение записей в блокчейне."
   },
   {
     "id": 24,
@@ -286,7 +309,8 @@
       "Authenticating communication between a user and a bank"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "MAC позволяет сторонам с общим секретным ключом проверять подлинность и целостность сообщений, например при обмене данными с банком."
   },
   {
     "id": 25,
@@ -298,7 +322,8 @@
       "To allow employees to access company resources securely"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "VPN создаёт защищённый туннель через общедоступную сеть, позволяя сотруднику безопасно обращаться к внутренним ресурсам организации."
   },
   {
     "id": 26,
@@ -310,7 +335,8 @@
       "Use a message authentication code, with the key known to everyone, to generate a tag for each advisory when it is released."
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Цифровая подпись позволяет всем проверять сообщение с помощью публичного ключа, а подписывать его может только обладатель приватного ключа. Общий публичный MAC-ключ такой защиты не даст."
   },
   {
     "id": 27,
@@ -322,7 +348,8 @@
       "Elliptic Curve Cryptography (ECC)"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "ECC (Elliptic Curve Cryptography) — раздел криптографии, использующий группы точек эллиптических кривых. Их операции лежат в основе обмена ключами и цифровых подписей."
   },
   {
     "id": 28,
@@ -334,7 +361,8 @@
       "Recover the secret key"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В эксперименте CCA противник пытается угадать, какое из двух выбранных сообщений зашифровано, даже имея доступ к разрешённым запросам расшифрования."
   },
   {
     "id": 29,
@@ -346,7 +374,8 @@
       "Alice using her private key"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Сообщение зашифровано публичным ключом Боба. Приватный ключ, необходимый для расшифрования, находится только у Боба."
   },
   {
     "id": 30,
@@ -358,7 +387,8 @@
       "Situations where the attacker breaks the algorithm"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Модель CCA учитывает ситуации, в которых противник способен подавать выбранные шифротексты на расшифрование и наблюдать результат."
   },
   {
     "id": 31,
@@ -370,7 +400,8 @@
       "Because factoring algorithms run in sub-exponential time"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Для факторизации большого числа известны субэкспоненциальные методы. В отличие от полного перебора симметричных ключей, они не обязаны проверять все 2^n вариантов."
   },
   {
     "id": 32,
@@ -382,7 +413,8 @@
       "A hardware attacker"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "При проверке целостности рассматривается активный противник: он может изменять, подменять и внедрять сообщения, а не только наблюдать за трафиком."
   },
   {
     "id": 33,
@@ -394,7 +426,8 @@
       "Encryption becomes deterministic"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В конечной группе для элемента g выполняется g^|G| = 1, поэтому показатель можно сокращать по порядку группы. Для ненулевых остатков по простому p это связано с малой теоремой Ферма."
   },
   {
     "id": 34,
@@ -406,7 +439,8 @@
       "ChaCha20-Poly1305"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Обычный One-Time Pad гарантирует секретность при правильном использовании, но не целостность. Изменение бита шифротекста меняет соответствующий бит сообщения."
   },
   {
     "id": 35,
@@ -418,7 +452,8 @@
       "The ciphertext becomes invalid"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Поскольку M = C XOR K, изменение одного бита шифротекста приводит к изменению того же бита открытого текста."
   },
   {
     "id": 36,
@@ -430,7 +465,8 @@
       "A password authentication method"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "PKI — инфраструктура управления публичными ключами и сертификатами: выдача, проверка, срок действия и отзыв сертификатов."
   },
   {
     "id": 37,
@@ -442,7 +478,8 @@
       "The ciphertext"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "При Encrypt-then-Authenticate сначала получают шифротекст, затем вычисляют MAC именно от него. Получатель проверяет тег перед принятием сообщения."
   },
   {
     "id": 38,
@@ -454,7 +491,8 @@
       "Provides a perpetual encryption for data at rest."
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Прямая секретность (Forward Secrecy) защищает прошлые сеансовые ключи при последующей компрометации долговременного приватного ключа, если эфемерные ключи не сохранены."
   },
   {
     "id": 39,
@@ -466,7 +504,8 @@
       "SSL and TLS"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "HTTPS — обмен HTTP по защищённому каналу TLS. SSL — его устаревший предшественник; сегодня следует использовать современные версии TLS."
   },
   {
     "id": 40,
@@ -478,7 +517,8 @@
       "Polynomial in the length of the inputs"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Быстрое возведение в степень использует O(log B) модульных умножений. С учётом стоимости умножения это полиномиально от битовой длины входа."
   },
   {
     "id": 41,
@@ -490,7 +530,8 @@
       "It requires physical storage"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Цифровой файл можно копировать без потери качества и быстро распространять. Поэтому без дополнительных мер контролировать его копии трудно."
   },
   {
     "id": 42,
@@ -503,7 +544,8 @@
     ],
     "answer": null,
     "review": "ambiguous",
-    "note": "Algorithm referred to as “this algorithm” without context."
+    "note": "Algorithm referred to as “this algorithm” without context.",
+    "explanation": "Без названия алгоритма определить сложность нельзя. Если имеется в виду быстрое модульное возведение в степень, оно полиномиально по битовой длине входа."
   },
   {
     "id": 43,
@@ -515,7 +557,8 @@
       "Firewall configuration"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Смарт-контракты могут фиксировать передачу цифровых прав на активы, например автомобиль или недвижимость. Реальный юридический переход права дополнительно зависит от законодательства."
   },
   {
     "id": 44,
@@ -527,7 +570,8 @@
       "Authenticate the ciphertext only"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "При наивном Encrypt-and-Authenticate отдельно шифруют M и вычисляют MAC от M. Тег открытого текста может раскрывать совпадения сообщений."
   },
   {
     "id": 45,
@@ -539,7 +583,8 @@
       "Injecting new ciphertexts into the communication channel"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Активный противник может не только изменять существующие шифротексты, но и добавлять новые в канал. Поэтому требуется криптографическая проверка подлинности."
   },
   {
     "id": 46,
@@ -551,7 +596,8 @@
       "Every group of prime order is infinite"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "По теореме Лагранжа порядок любого элемента делит порядок группы. Если порядок группы прост, любой элемент кроме единичного имеет полный порядок и является генератором."
   },
   {
     "id": 47,
@@ -563,7 +609,8 @@
       "The algorithm avoids multiplication"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Алгоритм на каждом шаге делит показатель приблизительно пополам, поэтому число шагов растёт как log₂ B, а не как B."
   },
   {
     "id": 48,
@@ -575,7 +622,8 @@
       "They allow all employees to access all keys"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Управление ключами позволяет ограничить доступ по ролям и выдавать ключи только тем сервисам и сотрудникам, которым они необходимы."
   },
   {
     "id": 49,
@@ -587,7 +635,8 @@
       "They replace encryption protocols"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "VPN защищает соединение до VPN-сервера, а Tor направляет трафик через несколько узлов для повышения анонимности. Ни один из них сам по себе не гарантирует полную анонимность."
   },
   {
     "id": 50,
@@ -599,7 +648,8 @@
       "Avalanche effect"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Collision resistance — устойчивость к коллизиям, то есть сложность поиска любых двух разных сообщений с одинаковым хешем."
   },
   {
     "id": 51,
@@ -611,7 +661,8 @@
       "Mathematical proofs require efficiency"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Криптографические операции выполняются на реальных устройствах, поэтому при достаточной безопасности требуется приемлемое время работы и использование ресурсов."
   },
   {
     "id": 52,
@@ -623,7 +674,8 @@
       "Pseudo One-Time Pad"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Псевдоодноразовый блокнот использует PRG для расширения короткого ключа в длинную маску, которая затем складывается с сообщением по XOR."
   },
   {
     "id": 53,
@@ -635,7 +687,8 @@
       "Brute force attack"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В стандартном эксперименте безопасности MAC противник может адаптивно выбирать сообщения и получать их теги. Затем он должен подделать тег нового сообщения."
   },
   {
     "id": 54,
@@ -647,7 +700,8 @@
       "Computing discrete logarithms is computationally hard"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Предположение о сложности дискретного логарифма утверждает, что при известных g и g^x найти x вычислительно трудно в правильно выбранной группе."
   },
   {
     "id": 55,
@@ -659,7 +713,8 @@
       "Authenticate-then-Encrypt"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Encrypt-then-Authenticate: сначала шифруют сообщение, затем аутентифицируют шифротекст. Это стандартная надёжная композиция при независимых ключах и подходящих примитивах."
   },
   {
     "id": 56,
@@ -671,7 +726,8 @@
       "An algorithm that generates bit sequences determined by an initial seed"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "PRNG — детерминированный алгоритм, который по начальному состоянию (seed) генерирует последовательность, похожую на случайную. Криптографический PRNG должен быть непредсказуемым."
   },
   {
     "id": 57,
@@ -683,7 +739,8 @@
       "Side-channel attack"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Chosen-Ciphertext Attack (CCA) — модель, в которой противник может запрашивать результаты расшифрования выбранных шифротекстов с ограничениями эксперимента."
   },
   {
     "id": 58,
@@ -695,7 +752,8 @@
       "They are identical concepts"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Секретность отвечает на вопрос «может ли кто-то прочитать данные?», а целостность — «может ли кто-то незаметно их изменить?». Одно не следует из другого."
   },
   {
     "id": 59,
@@ -707,7 +765,8 @@
       "Confidentiality only"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Смарт-контракты наследуют проверяемость записей, устойчивость к подмене и возможность связать подписанную транзакцию с ключом. Конкретные гарантии зависят от блокчейна."
   },
   {
     "id": 60,
@@ -720,7 +779,8 @@
     ],
     "answer": null,
     "review": "ambiguous",
-    "note": "The number of algorithm classes depends on the lecture classification."
+    "note": "The number of algorithm classes depends on the lecture classification.",
+    "explanation": "В курсе дискретные логарифмы обычно разделяют на два класса методов: общие (generic) и специализированные, использующие структуру группы. Другие классификации также возможны."
   },
   {
     "id": 61,
@@ -732,7 +792,8 @@
       "An identity"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Генератор g — элемент, последовательные степени которого охватывают все элементы циклической группы G."
   },
   {
     "id": 62,
@@ -744,7 +805,8 @@
       "A deterministic encryption scheme cannot be CPA-secure."
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В публичном шифровании открытый ключ доступен противнику, поэтому он может самостоятельно шифровать выбранные сообщения. Отдельный оракул шифрования не добавляет возможностей."
   },
   {
     "id": 63,
@@ -756,7 +818,8 @@
       "N"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В мультипликативной записи единичный элемент обозначается 1: для любого g выполняется g·1 = g."
   },
   {
     "id": 64,
@@ -768,7 +831,8 @@
       "To speed up encryption"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Клиент может изменять хранимые браузером значения cookie. MAC или подпись позволяют серверу обнаружить подмену, например изменение цены или роли пользователя."
   },
   {
     "id": 65,
@@ -780,7 +844,8 @@
       "Change encryption keys"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Пассивный противник только наблюдает передаваемые данные. Он не изменяет и не внедряет сообщения в канал."
   },
   {
     "id": 66,
@@ -792,7 +857,8 @@
       "Newton algorithm"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Алгоритм Евклида вычисляет НОД повторным делением с остатком: gcd(a,b) = gcd(b,a mod b), пока b не станет нулём."
   },
   {
     "id": 67,
@@ -804,7 +870,8 @@
       "It must use public keys"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Для композиции Encrypt-then-Authenticate шифрование должно обеспечивать конфиденциальность против выбранных открытых текстов (CPA), а MAC — подлинность."
   },
   {
     "id": 68,
@@ -816,7 +883,8 @@
       "The communicating parties need to have some prior relationship."
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "И симметричная, и асимметричная криптография требуют качественной случайности для генерации ключей или других параметров. Публичные ключи не устраняют эту потребность."
   },
   {
     "id": 69,
@@ -828,7 +896,8 @@
       "It offers strong security with shorter key lengths"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "При сопоставимом уровне классической стойкости ECC использует значительно меньшие параметры, поскольку для подходящих кривых нет столь быстрых алгоритмов, как GNFS для RSA."
   },
   {
     "id": 70,
@@ -840,7 +909,8 @@
       "Use of physical key exchange"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "PKI строится вокруг пар публичных и приватных ключей и сертификатов, связывающих открытый ключ с владельцем."
   },
   {
     "id": 71,
@@ -852,7 +922,8 @@
       "Gen , Mac, and Vrfy"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Gen создаёт секретный ключ, Mac вычисляет тег сообщения, Vrfy проверяет правильность тега."
   },
   {
     "id": 72,
@@ -864,7 +935,8 @@
       "N"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В аддитивной записи нейтральный элемент обозначается 0, поскольку g + 0 = g."
   },
   {
     "id": 73,
@@ -876,7 +948,8 @@
       "Only banks"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "PCI DSS применяется к организациям, которые хранят, обрабатывают или передают данные платёжных карт либо могут влиять на безопасность соответствующей среды."
   },
   {
     "id": 74,
@@ -888,7 +961,8 @@
       "An attacker is unable to impersonate either party taking part in the protocol."
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "При предположении DDH наблюдатель не может отличить общий ключ DH от случайного элемента группы. Сам протокол без аутентификации не защищает от подмены сторон."
   },
   {
     "id": 75,
@@ -900,7 +974,8 @@
       "2048 bits"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В стандартных таблицах классической криптостойкости RSA с модулем 2048 бит соответствует примерно 112 битам симметричной стойкости."
   },
   {
     "id": 76,
@@ -912,7 +987,8 @@
       "The attacker can eavesdrop on as many ciphertexts as it likes."
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В базовом определении совершенной секретности рассматривается наблюдение одного шифротекста: его знание не меняет вероятностное распределение сообщения."
   },
   {
     "id": 77,
@@ -924,7 +1000,8 @@
       "They use encryption"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Радиосигнал распространяется за пределы физического устройства и может быть принят посторонними. Поэтому беспроводным сетям нужны шифрование и аутентификация."
   },
   {
     "id": 78,
@@ -936,7 +1013,8 @@
       "To remove compliance requirements"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Службы управления ключами отвечают за их создание, хранение, распределение, ротацию и отзыв в различных сервисах организации."
   },
   {
     "id": 79,
@@ -948,7 +1026,8 @@
       "Only key"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В наивной схеме передают шифротекст C = Enc(M) и тег T = MAC(M), то есть оба результата. Ключи остаются секретными."
   },
   {
     "id": 80,
@@ -960,7 +1039,8 @@
       "RSA"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "RSA использует произведение больших простых чисел N = p·q. Знание их факторизации позволяет вычислить приватный ключ, хотя точная эквивалентность всех задач RSA факторизации не доказана."
   },
   {
     "id": 81,
@@ -972,7 +1052,8 @@
       "Firewalls"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Криптографические хеш-функции и цифровые подписи помогают связывать блоки и подтверждать транзакции, а консенсус согласует состояние реестра."
   },
   {
     "id": 82,
@@ -984,7 +1065,8 @@
       "The exponent is always small"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Сведение промежуточных результатов по модулю N ограничивает их размер, а повторное возведение в квадрат уменьшает число операций до O(log B)."
   },
   {
     "id": 83,
@@ -996,7 +1078,8 @@
       "Digital signature scheme."
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Компания подписывает обновление приватным ключом, а клиенты проверяют подпись публичным. Так клиенту не нужно знать секрет, позволяющий подделывать обновления."
   },
   {
     "id": 84,
@@ -1008,7 +1091,8 @@
       "It replaces the need for updates"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Изучение способов нарушения криптографических протоколов показывает, почему важны корректный выбор примитивов, параметры и реализация, а не только сильный шифр."
   },
   {
     "id": 85,
@@ -1020,7 +1104,8 @@
       "It guarantees data storage"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Сертификат в PKI связывает имя сайта с его публичным ключом. Проверка цепочки доверия и имени домена помогает удостовериться, что соединение установлено с нужным сайтом."
   },
   {
     "id": 86,
@@ -1032,7 +1117,8 @@
       "A hash of the key"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Отправитель вычисляет T = MAC(K,M) с помощью общего секретного ключа K и передаёт тег получателю для проверки."
   },
   {
     "id": 87,
@@ -1044,7 +1130,8 @@
       "Hashing passwords"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Diffie–Hellman позволяет сторонам получить общий секрет, обмениваясь публичными значениями. Этот секрет затем используется для создания сеансовых ключей."
   },
   {
     "id": 88,
@@ -1056,7 +1143,8 @@
       "The receiver automatically rejects it"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В схеме без аутентификации поддельный шифротекст может расшифроваться в некоторый открытый текст. Аутентифицированное шифрование должно отвергнуть подделку."
   },
   {
     "id": 89,
@@ -1068,7 +1156,8 @@
       "A physical form of money"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Криптовалюта — цифровая валюта, в которой криптографические механизмы подтверждают транзакции и контроль над средствами."
   },
   {
     "id": 90,
@@ -1080,7 +1169,8 @@
       "10"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Обратный элемент по модулю существует только при gcd(a,N)=1. Здесь gcd(10,15)=5, поэтому число 10 не имеет мультипликативного обратного по модулю 15."
   },
   {
     "id": 91,
@@ -1093,7 +1183,8 @@
     ],
     "answer": null,
     "review": "ambiguous",
-    "note": "A deployed smart contract is not generally revocable merely by holding a private key."
+    "note": "A deployed smart contract is not generally revocable merely by holding a private key.",
+    "explanation": "Развёрнутый смарт-контракт обычно нельзя произвольно отозвать даже владельцу ключа. Возможность остановки или обновления зависит от функций, предусмотренных в коде."
   },
   {
     "id": 92,
@@ -1105,7 +1196,8 @@
       "Encryption always prevents modification"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Обычное шифрование может быть пластичным (malleable): изменение шифротекста иногда предсказуемо изменяет открытый текст. Для целостности нужна аутентификация."
   },
   {
     "id": 93,
@@ -1117,7 +1209,8 @@
       "NASA"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "NIST — Национальный институт стандартов и технологий США. Он выпускает рекомендации по криптографическим алгоритмам, параметрам и длинам ключей."
   },
   {
     "id": 94,
@@ -1130,7 +1223,8 @@
     ],
     "answer": null,
     "review": "ambiguous",
-    "note": "Attack described is missing from the question."
+    "note": "Attack described is missing from the question.",
+    "explanation": "В вопросе не указано, какая именно атака описана. Пассивная атака только наблюдает данные, активная изменяет их, а аппаратная или физическая связана с устройством."
   },
   {
     "id": 95,
@@ -1142,7 +1236,8 @@
       "Quadratic in N"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Наивный метод выполняет умножение B раз, поэтому сложность линейна по величине B, но экспоненциальна по числу битов B."
   },
   {
     "id": 96,
@@ -1154,7 +1249,8 @@
       "The same message always produces the same tag"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "При одном ключе детерминированный MAC выдаёт одинаковый тег для одинакового сообщения. Если тег передаётся открыто вместе с шифротекстом, наблюдатель замечает повторения."
   },
   {
     "id": 97,
@@ -1166,7 +1262,8 @@
       "When it has no identity"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Группа циклична, если существует хотя бы один элемент, степени которого порождают всю группу."
   },
   {
     "id": 98,
@@ -1178,7 +1275,8 @@
       "To find a nonce that produces a hash with enough leading zeros"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Proof-of-Work требует подобрать значение nonce, чтобы хеш заголовка блока был меньше целевого порога. Условие часто представляют как необходимое число ведущих нулей."
   },
   {
     "id": 99,
@@ -1190,7 +1288,8 @@
       "World War I"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В учебниках истории криптографии анализ кода AF в связи с битвой при Мидуэе приводят как пример получения подтверждения гипотезы о значении кодового обозначения."
   },
   {
     "id": 100,
@@ -1202,7 +1301,8 @@
       "Public key encryption"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Message Authentication Code (MAC) использует общий секретный ключ, позволяя обнаруживать подмену и подтверждать подлинность сообщений."
   },
   {
     "id": 101,
@@ -1214,7 +1314,8 @@
       "The user’s operating system"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "VPN создаёт виртуальное сетевое подключение, как если бы устройство находилось внутри удалённой сети, хотя физически оно может находиться в другом месте."
   },
   {
     "id": 102,
@@ -1226,7 +1327,8 @@
       "SSL"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "WPA2 и WPA3 — последующие поколения защиты Wi-Fi после первоначального WPA. WPA3 является более новым стандартом."
   },
   {
     "id": 103,
@@ -1238,7 +1340,8 @@
       "Compression"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Ассоциативность означает (f·g)·h = f·(g·h). Порядок группировки операций не меняет результат."
   },
   {
     "id": 104,
@@ -1250,7 +1353,8 @@
       "An active adversary does not affect protocols"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Пассивный противник наблюдает обмен, а активный может вмешиваться: менять, подменять или внедрять данные."
   },
   {
     "id": 105,
@@ -1262,7 +1366,8 @@
       "Efficiency is not important"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Для практической криптографии операции группы должны эффективно вычисляться, обычно за полиномиальное время от размера параметров."
   },
   {
     "id": 106,
@@ -1274,7 +1379,8 @@
       "A network firewall"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Устройство Интернета вещей (IoT) — физическое устройство, оснащённое вычислительными средствами и часто датчиками, которое обменивается данными по сети."
   },
   {
     "id": 107,
@@ -1286,7 +1392,8 @@
       "It is required for hardware development only"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Криптограф должен учитывать, как трафик передаётся по сети, чтобы правильно интегрировать защиту данных в существующие протоколы."
   },
   {
     "id": 108,
@@ -1298,7 +1405,8 @@
       "The same plaintext always produces the same ciphertext"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Детерминированное шифрование повторяет один и тот же шифротекст для одинакового открытого текста при неизменном ключе. Противник с возможностью выбирать сообщения может проверить совпадение."
   },
   {
     "id": 109,
@@ -1310,7 +1418,8 @@
       "Blowfish"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "RSA — классический широко стандартизованный асимметричный алгоритм. SHA-256 — хеш, AES и Blowfish — симметричные шифры."
   },
   {
     "id": 110,
@@ -1322,7 +1431,8 @@
       "A hash database"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "MAC-оракул — абстрактный интерфейс эксперимента: принимает выбранное сообщение и возвращает его корректный тег под неизвестным противнику ключом."
   },
   {
     "id": 111,
@@ -1334,7 +1444,8 @@
       "Because RSA keys are random"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Классические алгоритмы факторизации существенно эффективнее полного перебора всех чисел. Поэтому для требуемого уровня стойкости модуль RSA должен быть достаточно большим."
   },
   {
     "id": 112,
@@ -1346,7 +1457,8 @@
       "They changed the encryption key"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В учебном историческом примере гипотезу о значении обозначения AF подтвердили анализом независимо наблюдаемого сообщения. Это иллюстрирует роль контекста и проверяемых гипотез в криптоанализе."
   },
   {
     "id": 113,
@@ -1358,7 +1470,8 @@
       "If the hash-and-sign approach is used, then signing M will take roughly the same time as hashing M."
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Hash-and-sign: сначала вычисляют SHA-256 всего большого файла, затем подписывают один короткий хеш. На 500 МБ основное время расходуется на хеширование, а подпись выполняется один раз."
   },
   {
     "id": 114,
@@ -1371,7 +1484,8 @@
     ],
     "answer": null,
     "review": "ambiguous",
-    "note": "“This property” is undefined."
+    "note": "“This property” is undefined.",
+    "explanation": "Без свойства, упомянутого в предыдущем фрагменте лекции, точный ответ не определён. Если речь о сочетании конфиденциальности и подлинности шифротекста, это authenticated encryption."
   },
   {
     "id": 115,
@@ -1383,7 +1497,8 @@
       "Linear in the input length"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "При обычном сложении n-битных чисел обрабатывают каждый разряд с переносом один раз, поэтому временная сложность O(n)."
   },
   {
     "id": 116,
@@ -1395,7 +1510,8 @@
       "A function that can be reversed easily"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Trapdoor one-way function легко вычислить вперёд. Обратное вычисление практически трудно без специальной секретной информации — «лазейки»."
   },
   {
     "id": 117,
@@ -1407,7 +1523,8 @@
       "DH and asymmetric cryptography form the basis of public key cryptography"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "DH относится к асимметричным протоколам согласования секрета. Он вместе с другими публично-ключевыми примитивами позволяет сторонам защищать обмен без заранее общего ключа."
   },
   {
     "id": 118,
@@ -1419,7 +1536,8 @@
       "Eliminating key exchange protocols"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Гибридная схема использует асимметричный механизм для согласования или передачи короткого симметричного ключа, а затем быстрый симметричный шифр для данных."
   },
   {
     "id": 119,
@@ -1431,7 +1549,8 @@
       "By removing transaction records"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Криптовалюты часто используют адреса вместо личных имён, что обеспечивает псевдонимность. Публичная история транзакций не гарантирует полной анонимности."
   },
   {
     "id": 120,
@@ -1443,7 +1562,8 @@
       "Polynomial"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "GNFS имеет субэкспоненциальную сложность: быстрее экспоненциальных методов по длине входа, но не полиномиальную."
   },
   {
     "id": 121,
@@ -1455,7 +1575,8 @@
       "All of the above"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "PKI и цифровые подписи помогают обеспечивать аутентификацию, проверяемую целостность и доказуемую связь подписи с ключом. Непререкаемость зависит также от правил и контроля ключей."
   },
   {
     "id": 122,
@@ -1468,7 +1589,8 @@
     ],
     "answer": null,
     "review": "ambiguous",
-    "note": "Question incorrectly generalizes indistinguishability to keys."
+    "note": "Question incorrectly generalizes indistinguishability to keys.",
+    "explanation": "Секретные ключи должны генерироваться непредсказуемо, а безопасное шифрование должно скрывать содержание. При этом не всякий защищённый шифротекст обязан буквально выглядеть случайной строкой, например из-за служебных полей."
   },
   {
     "id": 123,
@@ -1480,7 +1602,8 @@
       "Strong encryption algorithms can still be compromised"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Утечка, повторное использование или отсутствие своевременной ротации ключей может разрушить безопасность даже надёжного алгоритма."
   },
   {
     "id": 124,
@@ -1492,7 +1615,8 @@
       "Collision resistance"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Устойчивость к коллизиям означает вычислительную сложность нахождения двух любых различных входов x и y, для которых H(x)=H(y)."
   },
   {
     "id": 125,
@@ -1504,7 +1628,8 @@
       "Linear time"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Школьное умножение двух n-битных чисел использует порядка n² элементарных операций. Поэтому его сложность квадратична."
   },
   {
     "id": 126,
@@ -1516,7 +1641,8 @@
       "VPN tunnels"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Цифровые сертификаты связывают публичный ключ с идентификатором его владельца и подтверждаются подписью доверенной стороны."
   },
   {
     "id": 127,
@@ -1528,7 +1654,8 @@
       "The largest multiple of N"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "a mod N — остаток деления a на N, обычно выбираемый в диапазоне от 0 до N−1."
   },
   {
     "id": 128,
@@ -1540,7 +1667,8 @@
       "Complex mathematical computations"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Симметричное шифрование эффективно, но обе стороны должны безопасно получить и хранить один секретный ключ. Его компрометация ставит обмен под угрозу."
   },
   {
     "id": 129,
@@ -1552,7 +1680,8 @@
       "A key"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Mac(K,M) вычисляет короткий аутентификационный тег для сообщения M. Это не шифротекст и не новый ключ."
   },
   {
     "id": 130,
@@ -1564,7 +1693,8 @@
       "By using employer-controlled servers"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Tor пересылает данные через несколько узлов, применяя многослойное шифрование. Такое разделение маршрута затрудняет связывание отправителя с получателем."
   },
   {
     "id": 131,
@@ -1576,7 +1706,8 @@
       "The group modulus"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Порядок конечной группы |G| — количество различных элементов, входящих в G."
   },
   {
     "id": 132,
@@ -1588,7 +1719,8 @@
       "The ability to decrypt faster"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Malleability — свойство, позволяющее преобразовать шифротекст так, чтобы при расшифровании возникло предсказуемое изменение исходного сообщения."
   },
   {
     "id": 133,
@@ -1600,7 +1732,8 @@
       "Verification should fail"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "При корректном MAC любое неавторизованное изменение сообщения или тега должно привести к отказу проверки с подавляющей вероятностью."
   },
   {
     "id": 134,
@@ -1612,7 +1745,8 @@
       "Encryption must be deterministic"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "По теореме Шеннона для совершенной секретности пространство ключей должно быть не меньше пространства сообщений. Для всех n-битных сообщений требуется не менее n бит ключа."
   },
   {
     "id": 135,
@@ -1624,7 +1758,8 @@
       "A system designer"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Базовые определения секретности начинались с пассивного наблюдателя, который получает шифротексты, но не воздействует на канал."
   },
   {
     "id": 136,
@@ -1636,7 +1771,8 @@
       "The encryption key"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Общие алгоритмы дискретного логарифма используют групповые операции и зависят главным образом от порядка группы. Они не используют особенности представления конкретной группы."
   },
   {
     "id": 137,
@@ -1648,7 +1784,8 @@
       "Protecting copyright"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Криптография в защите интеллектуальной собственности применяется для защиты конфиденциальной информации, контроля доступа, цифровых прав и подтверждения целостности."
   },
   {
     "id": 138,
@@ -1660,7 +1797,8 @@
       "They are unrelated"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "n-битное положительное целое число имеет величину от 2^(n−1) до 2^n−1. Поэтому численная величина экспоненциально растёт с битовой длиной."
   },
   {
     "id": 139,
@@ -1672,7 +1810,8 @@
       "They provide stronger security than asymmetric algorithms"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Симметричные алгоритмы обычно требуют значительно меньше вычислений на большой объём данных, чем публично-ключевые. Поэтому их используют для массового шифрования."
   },
   {
     "id": 140,
@@ -1684,7 +1823,8 @@
       "A modulus and exponent"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Группа — множество с бинарной операцией, которая замкнута, ассоциативна, имеет нейтральный элемент и обратный элемент для каждого элемента множества."
   },
   {
     "id": 141,
@@ -1696,7 +1836,8 @@
       "Decrypts the ciphertext"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В Encrypt-then-Authenticate сначала проверяют тег шифротекста. Только после успешной проверки принимают и расшифровывают данные."
   },
   {
     "id": 142,
@@ -1708,7 +1849,8 @@
       "Only the tag"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В системе MAC отправитель посылает сообщение M и тег T, вычисленный из общего ключа. Сам ключ по каналу не передаётся."
   },
   {
     "id": 143,
@@ -1720,7 +1862,8 @@
       "HMAC"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "HMAC — широко распространённый MAC, построенный на криптографической хеш-функции и секретном ключе. Сам по себе SHA-1 без ключа не является MAC."
   },
   {
     "id": 144,
@@ -1732,7 +1875,8 @@
       "To avoid using TLS"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Стандарты и требования соответствия определяют, какие механизмы, параметры и процедуры допустимы в определённых отраслях."
   },
   {
     "id": 145,
@@ -1744,7 +1888,8 @@
       "Some curves cannot be computed"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Некоторые эллиптические кривые имеют структурные слабости или неподходящие параметры. Поэтому применяют тщательно исследованные кривые и проверяют входные точки."
   },
   {
     "id": 146,
@@ -1756,7 +1901,8 @@
       "It reduces message length"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Без аутентификации изменение шифротекста может предсказуемо изменить содержание сообщения. Принимающая сторона не сможет обязательно обнаружить подмену."
   },
   {
     "id": 147,
@@ -1768,7 +1914,8 @@
       "To increase bandwidth"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Nonce в Proof-of-Work — число, которое меняют при вычислении нового хеша кандидата блока. Оно не обязано быть случайным; важно получить другой результат хеша."
   },
   {
     "id": 148,
@@ -1780,7 +1927,8 @@
       "A general wants to communicate securely with a lieutenant"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Покупатель обычно не имеет заранее общего секрета с интернет-магазином. Аутентифицированный публичный ключ помогает создать защищённое соединение для передачи данных."
   },
   {
     "id": 149,
@@ -1792,7 +1940,8 @@
       "They replace encryption algorithms"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Требования защиты данных распространяются и на ключи: их доступность только авторизованным сторонам, безопасное хранение, ротацию и уничтожение."
   },
   {
     "id": 150,
@@ -1804,7 +1953,8 @@
       "Perfect secrecy ensures authentication"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Совершенная секретность означает, что наблюдатель не узнаёт сообщение из шифротекста. Она ничего не гарантирует относительно обнаружения его изменений."
   },
   {
     "id": 151,
@@ -1816,7 +1966,8 @@
       "To design and implement effective cryptographic solutions"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Понимание рисков беспроводных сетей позволяет подобрать механизмы аутентификации, шифрования и проверки целостности для их реальной модели угроз."
   },
   {
     "id": 152,
@@ -1828,7 +1979,8 @@
       "Every element is unique"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Для каждого элемента g группы существует обратный g⁻¹, такой что g·g⁻¹ = e, где e — нейтральный элемент."
   },
   {
     "id": 153,
@@ -1840,7 +1992,8 @@
       "Which of the two messages was encrypted"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В CPA-эксперименте противник выбирает два сообщения одинаковой длины и пытается отличить шифрование одного от шифрования другого."
   },
   {
     "id": 154,
@@ -1852,7 +2005,8 @@
       "Elliptic curve groups"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Группы точек эллиптических кривых — важный класс групп для публично-ключевой криптографии наряду с группами остатков по модулю."
   },
   {
     "id": 155,
@@ -1864,7 +2018,8 @@
       "To improve bandwidth"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Ethernet сам по себе не обеспечивает конфиденциальность всего трафика. Криптография помогает предотвращать чтение и подмену передаваемых данных."
   },
   {
     "id": 156,
@@ -1876,7 +2031,8 @@
       "They reduce bandwidth"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Коды исправления ошибок рассчитаны на случайные искажения. Злоумышленник может изменять данные и пересчитывать обычный код, поэтому нужна проверка с секретом."
   },
   {
     "id": 157,
@@ -1888,7 +2044,8 @@
       "Because tags expire immediately"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Если разрешить выбрать уже запрошенное сообщение, противник просто вернёт известный тег. Новизна сообщения отличает подделку от повторного использования ответа оракула."
   },
   {
     "id": 158,
@@ -1900,7 +2057,8 @@
       "Before verification"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В Encrypt-then-Authenticate подлинность шифротекста проверяется до его принятия. Если тег неверен, сообщение отклоняют."
   },
   {
     "id": 159,
@@ -1912,7 +2070,8 @@
       "Messages are not encrypted"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Конфиденциальность нескольких сообщений требует, чтобы противник не мог узнавать их содержание даже при наблюдении многих шифротекстов, созданных по одному ключу."
   },
   {
     "id": 160,
@@ -1924,7 +2083,8 @@
       "Post the public key on one's webpage."
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Публиковать можно публичный ключ, но не приватный: любой обладатель приватного ключа сможет расшифровывать предназначенные владельцу сообщения."
   },
   {
     "id": 161,
@@ -1936,7 +2096,8 @@
       "Only addition is efficient"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Сложение, вычитание, умножение и деление целых чисел реализуются алгоритмами, работающими за полиномиальное время от битовой длины входа."
   },
   {
     "id": 162,
@@ -1948,7 +2109,8 @@
       "The adversary replaces encryption keys"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Пассивная атака состоит в наблюдении или прослушивании канала без изменения передаваемых данных."
   },
   {
     "id": 163,
@@ -1960,7 +2122,8 @@
       "Public-key encryption of M is not possible with the given scheme, since the scheme only supports 128-bit messages."
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Гибридное шифрование применяет медленную публично-ключевую операцию только к короткому сеансовому ключу. 100 МБ данных шифруются быстрым симметричным алгоритмом."
   },
   {
     "id": 164,
@@ -1972,7 +2135,8 @@
       "TLS Authority"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "PCI (Payment Card Industry) — контекст стандартов защиты платёжных карт; PCI Security Standards Council разрабатывает, в частности, PCI DSS."
   },
   {
     "id": 165,
@@ -1984,7 +2148,8 @@
       "MAC algorithms are probabilistic"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Проверка MAC сама по себе не хранит историю сообщений. Повтор старого подлинного сообщения и тега снова проходит проверку, если протокол не контролирует свежесть."
   },
   {
     "id": 166,
@@ -1996,7 +2161,8 @@
       "Solvable in constant time"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "«Лёгкой» в вычислительной теории обычно называют задачу, решаемую за полиномиальное время от размера входа."
   },
   {
     "id": 167,
@@ -2007,9 +2173,9 @@
       "The key space of the scheme is at least as large as the message space.",
       "The scheme is perfectly secret."
     ],
-    "answer": null,
-    "review": "ambiguous",
-    "note": "Multiple-selection wording; B is supported, but form is not single-choice."
+    "answer": 1,
+    "review": "reviewed",
+    "explanation": "Верным является утверждение про PRG: генератор расширяет n-битный ключ до 2n-битной маски, обеспечивая вычислительную секретность одного сообщения. Ключей 2^n, сообщений 2^(2n), поэтому совершенной секретности нет; повторное использование маски небезопасно."
   },
   {
     "id": 168,
@@ -2021,7 +2187,8 @@
       "A group without inverses"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Циклическая группа имеет генератор g: каждый элемент группы можно выразить как степень g (или кратное g в аддитивной записи)."
   },
   {
     "id": 169,
@@ -2033,7 +2200,8 @@
       "Malleability is required for encryption"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Сильно выраженная пластичность даёт возможность связать открытый текст изменённого шифротекста с исходным. Это несовместимо с обычной CCA-безопасностью."
   },
   {
     "id": 170,
@@ -2045,7 +2213,8 @@
       "Encryption"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Авторское право предоставляет правообладателю контроль над определёнными способами использования, воспроизведения и распространения произведения с установленными законом исключениями."
   },
   {
     "id": 171,
@@ -2057,7 +2226,8 @@
       "No need for encryption"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Многие IoT-устройства имеют мало памяти, слабый процессор и ограниченную батарею. Защита данных должна учитывать эти ресурсы."
   },
   {
     "id": 172,
@@ -2069,7 +2239,8 @@
       "WPA2"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "WEP (Wired Equivalent Privacy) был ранним механизмом защиты Wi-Fi. Он считается небезопасным и был заменён более современными стандартами WPA."
   },
   {
     "id": 173,
@@ -2081,7 +2252,8 @@
       "An element whose powers produce every element of the group"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Элемент g является генератором, если его степени образуют все элементы рассматриваемой группы, а не только её часть."
   },
   {
     "id": 174,
@@ -2094,7 +2266,8 @@
     ],
     "answer": null,
     "review": "ambiguous",
-    "note": "Subgroup is not defined."
+    "note": "Subgroup is not defined.",
+    "explanation": "Чтобы вычислить порядок подгруппы, нужно знать её определение, например генератор или исходный порядок. В вопросе отсутствует необходимый контекст; в стандартной подгруппе простого порядка q ответ был бы q."
   },
   {
     "id": 175,
@@ -2106,7 +2279,8 @@
       "Number theory is not related to cryptography"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Симметричные примитивы можно конструировать с помощью битовых операций, подстановок и комбинаторных преобразований без сложной теории чисел. Она особенно важна для публично-ключевых схем."
   },
   {
     "id": 176,
@@ -2118,7 +2292,8 @@
       "By eliminating competition"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Защита исследовательских данных и конфиденциальных разработок уменьшает риски утечки и повышает доверие к обмену информацией."
   },
   {
     "id": 177,
@@ -2130,7 +2305,8 @@
       "A legal mechanism that allows creators to exclusively use and distribute their original works"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Авторское право — юридическая защита оригинальных произведений, предоставляющая правообладателю определённые исключительные права на их использование."
   },
   {
     "id": 178,
@@ -2142,7 +2318,8 @@
       "The decimal representation"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "При анализе алгоритмов размер целого числа обычно измеряют количеством битов его двоичной записи, а не самим численным значением."
   },
   {
     "id": 179,
@@ -2154,7 +2331,8 @@
       "Smart thermostat"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Умный термостат измеряет температуру, обрабатывает показания и связывается с сетью, поэтому является типичным бытовым IoT-устройством."
   },
   {
     "id": 180,
@@ -2166,7 +2344,8 @@
       "Blockchain technology"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Многие криптовалюты, включая Bitcoin, используют блокчейн для распределённого учёта транзакций и согласования состояния реестра."
   },
   {
     "id": 181,
@@ -2178,7 +2357,8 @@
       "The receiver automatically rejects the message"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Если используется шифрование без аутентификации, изменённый шифротекст может расшифроваться в изменённое сообщение. AEAD, напротив, должен отклонить подделку."
   },
   {
     "id": 182,
@@ -2190,7 +2370,8 @@
       "Both messages are encrypted"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В эксперименте безопасности выбирают случайный бит b и шифруют одно из сообщений: m_b. Противник пытается угадать этот бит."
   },
   {
     "id": 183,
@@ -2202,7 +2383,8 @@
       "The capabilities of the attacker"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Модель угроз определяет, что способен делать противник: наблюдать, отправлять запросы, изменять данные или получать другие допустимые сведения."
   },
   {
     "id": 184,
@@ -2214,7 +2396,8 @@
       "It doubles"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Быстрое возведение в степень на каждой итерации обрабатывает младший бит показателя и делит его на два с округлением вниз."
   },
   {
     "id": 185,
@@ -2226,7 +2409,8 @@
       "Brute-force attacks"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "MAC позволяет подтвердить подлинность, но не обеспечивает свежесть сам по себе. Повторная передача старого действительного сообщения требует отдельной защиты."
   },
   {
     "id": 186,
@@ -2238,7 +2422,8 @@
       "Because DDH uses fewer inputs"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Если умеем вычислять g^(ab) по g^a и g^b (решать CDH), то можем сравнить его с предложенным элементом и решить DDH. Поэтому предположение о сложности DDH сильнее."
   },
   {
     "id": 187,
@@ -2250,7 +2435,8 @@
       "Hash functions"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Обычная CPA-безопасность требует, чтобы повтор одного сообщения не раскрывался простым сравнением шифротекстов. Для этого используют случайность или корректно управляемое состояние/nonce."
   },
   {
     "id": 188,
@@ -2262,7 +2448,8 @@
       "An attacker can detect that the same message was sent again"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Детерминированная схема может выдавать один и тот же шифротекст для повторной отправки одного сообщения, раскрывая факт совпадения."
   },
   {
     "id": 189,
@@ -2274,7 +2461,8 @@
       "Ensuring that the message is encrypted"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Целостность — уверенность в том, что принятое сообщение не было изменено; аутентичность дополнительно подтверждает его происхождение от ожидаемой стороны."
   },
   {
     "id": 190,
@@ -2286,7 +2474,8 @@
       "It compresses messages"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Модульное возведение в степень лежит в основе RSA, классических протоколов Diffie–Hellman и ряда схем цифровых подписей."
   },
   {
     "id": 191,
@@ -2297,8 +2486,9 @@
       "The first party sends 8, the second party sends 12, and they share the key 20.",
       "The first party sends 3, the second party sends 10, and they share the key 11."
     ],
-    "answer": 1,
-    "review": "reviewed"
+    "answer": 0,
+    "review": "reviewed",
+    "explanation": "Вычисляем публичные значения: 2³ mod 23 = 8, 2¹⁰ mod 23 = 12. Общий секрет: 2^(3·10) mod 23 = 3. Значит, верен вариант с 8, 12 и 3."
   },
   {
     "id": 192,
@@ -2310,7 +2500,8 @@
       "It ensures confidentiality and authenticity through encryption and authentication"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Шифрование скрывает передаваемые данные, а аутентификация и теги целостности позволяют проверять участников и обнаруживать изменение трафика."
   },
   {
     "id": 193,
@@ -2322,7 +2513,8 @@
       "To compress encrypted data"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Понятие группы формализует множество и операции, необходимые для таких криптографических задач, как дискретный логарифм и согласование ключей."
   },
   {
     "id": 194,
@@ -2334,7 +2526,8 @@
       "5"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Модель OSI описывает семь уровней: физический, канальный, сетевой, транспортный, сеансовый, представления и прикладной."
   },
   {
     "id": 195,
@@ -2346,7 +2539,8 @@
       "Authenticating web cookies"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "MAC веб-cookie позволяет серверу убедиться, что сохранённые на стороне клиента данные не были изменены без знания ключа."
   },
   {
     "id": 196,
@@ -2358,7 +2552,8 @@
       "Integrity protection (secure MAC)"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "MAC должен обеспечивать неподделываемость тегов. Только тогда получатель может надёжно обнаруживать неавторизованные изменения данных."
   },
   {
     "id": 197,
@@ -2370,7 +2565,8 @@
       "Both secrecy and integrity"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Правильно построенное сочетание шифрования и аутентификации защищает как конфиденциальность, так и целостность."
   },
   {
     "id": 198,
@@ -2382,7 +2578,8 @@
       "Modifying ciphertext bits"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Replay attack — повторная отправка ранее действительного сообщения (и его тега). Без проверки свежести получатель может ошибочно принять его как новую команду."
   },
   {
     "id": 199,
@@ -2394,7 +2591,8 @@
       "Discrete log problems are harder in prime-order groups"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В группе простого порядка нет нетривиальных меньших подгрупп, что исключает ряд способов упрощения дискретного логарифма. Стойкость всё равно зависит от выбора группы."
   },
   {
     "id": 200,
@@ -2406,7 +2604,8 @@
       "MK"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "AF — историческое условное обозначение в учебном примере о криптоанализе, связанном с Мидуэем. Это вопрос на знание контекста лекции, а не формулы."
   },
   {
     "id": 201,
@@ -2418,7 +2617,8 @@
       "A ciphertext"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Vrfy(K,M,T) возвращает 1, если тег T признан действительным для M, и 0, если проверка не пройдена."
   },
   {
     "id": 202,
@@ -2430,7 +2630,8 @@
       "They remove randomness"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Для хорошо выбранных эллиптических кривых можно получить высокий уровень классической криптостойкости с меньшими параметрами, чем у RSA."
   },
   {
     "id": 203,
@@ -2442,7 +2643,8 @@
       "Application layer"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Типичный IPsec VPN работает на сетевом уровне (L3). При этом VPN — широкое понятие: существуют и туннели на других уровнях."
   },
   {
     "id": 204,
@@ -2454,7 +2656,8 @@
       "When a firewall allows traffic"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Смарт-контракт выполняет заранее запрограммированную логику при вызове транзакцией и выполнении необходимых условий."
   },
   {
     "id": 205,
@@ -2466,7 +2669,8 @@
       "A key can be securely used to encrypt only one message"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В стандартной схеме совершенной секретности One-Time Pad маску следует использовать ровно один раз. Повторное использование раскрывает связи между сообщениями."
   },
   {
     "id": 206,
@@ -2478,7 +2682,8 @@
       "Use a message authentication code, with the key shared between them, and generate a tag for each message they send."
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Двум общающимся сторонам достаточно общего секретного ключа MAC. Его теги позволяют проверять целостность и подлинность без публичных подписей."
   },
   {
     "id": 207,
@@ -2490,7 +2695,8 @@
       "Hash notation"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Групповую операцию часто записывают мультипликативно (g·h, g^n) или аддитивно (g+h, ng). Выбор обозначения не меняет аксиом группы."
   },
   {
     "id": 208,
@@ -2502,7 +2708,8 @@
       "Network speed"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Сравнение хеша данных с доверенным контрольным хешем помогает обнаружить изменения. Без доверенного эталона один хеш не доказывает подлинность."
   },
   {
     "id": 209,
@@ -2514,7 +2721,8 @@
       "It reduces ciphertext size"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Encrypt-then-MAC надёжно сочетает CPA-стойкое шифрование и подходящий неподделываемый MAC при независимых ключах и корректной проверке. Для общих теорем важны точные условия безопасности MAC."
   },
   {
     "id": 210,
@@ -2526,7 +2734,8 @@
       "It replaces TCP/IP"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "OSI — концептуальная семиуровневая модель, которая помогает классифицировать сетевые функции и понимать взаимодействие протоколов."
   },
   {
     "id": 211,
@@ -2538,7 +2747,8 @@
       "By shortening the tag"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Для защиты от повтора протокол проверяет свежесть: монотонный счётчик, nonce или временную метку в аутентифицированных данных."
   },
   {
     "id": 212,
@@ -2550,7 +2760,8 @@
       "Reduces the key size to improve system performance."
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Key stretching увеличивает стоимость каждой попытки проверки пароля, например с помощью специально замедленной функции выработки ключа. Это затрудняет массовый перебор."
   },
   {
     "id": 213,
@@ -2562,7 +2773,8 @@
       "Every element except the identity"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "По теореме Лагранжа порядок элемента делит простой порядок группы p. Любой неединичный элемент имеет порядок p и является генератором."
   },
   {
     "id": 214,
@@ -2574,7 +2786,8 @@
       "How to disable mining"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Тема раздела — представление транзакций в блоках и их связь с распределённым реестром; другие варианты не относятся к хранению транзакций."
   },
   {
     "id": 215,
@@ -2586,7 +2799,8 @@
       "Because data and communication must be secured in different environments"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Криптография применяется к сетевому трафику, IoT, промышленным системам, дискам и другим средам. В каждом контексте различаются ресурсы и модель угроз."
   },
   {
     "id": 216,
@@ -2598,7 +2812,8 @@
       "It fosters trust and reduces disputes"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Открытые записи и проверяемые условия исполнения помогают участникам сверить состояние и результат контракта. Это может уменьшать споры, хотя не гарантирует отсутствие ошибок."
   },
   {
     "id": 217,
@@ -2611,7 +2826,8 @@
     ],
     "answer": null,
     "review": "ambiguous",
-    "note": "The preceding ideas are missing."
+    "note": "The preceding ideas are missing.",
+    "explanation": "Без предыдущих идей лекции нельзя достоверно определить следующий раздел. Если непосредственно обсуждались факторизация и модульные степени, знакомство с задачей RSA логично."
   },
   {
     "id": 218,
@@ -2623,7 +2839,8 @@
       "Keys, certificates, and VPNs"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Блоки хранят записи, узлы поддерживают распределённую сеть, а протокол консенсуса согласует, какую историю считать действительной."
   },
   {
     "id": 219,
@@ -2635,7 +2852,8 @@
       "It requires division"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Наивный метод вычисляет A^B последовательным умножением на A B раз. Для показателя с n битами это может потребовать около 2^n умножений."
   },
   {
     "id": 220,
@@ -2647,7 +2865,8 @@
       "Public-key cryptography"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Теория чисел особенно важна для публично-ключевых алгоритмов: RSA опирается на модульные операции, DH — на группы и дискретные логарифмы."
   },
   {
     "id": 221,
@@ -2659,7 +2878,8 @@
       "When they gain system access"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Противник выигрывает эксперимент различимости, если правильно угадывает бит b, то есть какое из двух сообщений было зашифровано."
   },
   {
     "id": 222,
@@ -2671,7 +2891,8 @@
       "To increase hardware costs"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Промышленные протоколы передают управляющие и измерительные данные. Защита помогает обнаруживать неавторизованные изменения и ограничивать доступ к инфраструктуре."
   },
   {
     "id": 223,
@@ -2683,7 +2904,8 @@
       "The difficulty of finding an equivalent message and signature pair verified by the public key"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Безопасная подпись должна быть вычислительно трудно подделываемой: противник не должен суметь получить действительную подпись для нового сообщения без приватного ключа."
   },
   {
     "id": 224,
@@ -2695,7 +2917,8 @@
       "A VPN configuration"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Смарт-контракт — программа в блокчейне, которая исполняет заданные правила и обновляет его состояние, когда выполняются условия."
   },
   {
     "id": 225,
@@ -2707,7 +2930,8 @@
       "Encryption speed improves"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Если криптографический генератор предсказуем, создаваемые с его помощью ключи и случайные параметры могут стать предсказуемыми, нарушая предположения безопасности."
   },
   {
     "id": 226,
@@ -2719,7 +2943,8 @@
       "They conceal a user's IP address"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Сайты обычно видят адрес выходного VPN-сервера вместо исходного публичного IP пользователя. Это не скрывает абсолютно все способы идентификации."
   },
   {
     "id": 227,
@@ -2731,7 +2956,8 @@
       "By disabling network monitoring"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "VPN инкапсулирует сетевые пакеты в туннель и применяет шифрование и аутентификацию между клиентом и VPN-сервером."
   },
   {
     "id": 228,
@@ -2743,7 +2969,8 @@
       "The receiver outputs an error with overwhelming probability"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В контексте аутентифицированного шифрования новый поддельный шифротекст не должен пройти проверку, поэтому расшифрование возвращает символ ошибки с подавляющей вероятностью."
   },
   {
     "id": 229,
@@ -2755,7 +2982,8 @@
       "Hash functions"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "И MAC, и цифровые подписи обеспечивают аутентичность и целостность. MAC использует общий секрет для создания и проверки, подпись — приватный ключ и открытый ключ проверки."
   },
   {
     "id": 230,
@@ -2767,7 +2995,8 @@
       "Application layer"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "TCP обеспечивает надёжную передачу потока байтов между приложениями и относится к транспортному уровню OSI (Layer 4)."
   },
   {
     "id": 231,
@@ -2779,7 +3008,8 @@
       "They avoid modular arithmetic"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "ECC обеспечивает сравнимую классическую стойкость при меньших ключах, что снижает объём передаваемых данных и затраты ряда операций."
   },
   {
     "id": 232,
@@ -2791,7 +3021,8 @@
       "Algorithms that work for any group without using its structure"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Generic-алгоритмы применимы к любой подходящей группе, используя её абстрактные операции и сравнение элементов, а не конкретное представление."
   },
   {
     "id": 233,
@@ -2803,7 +3034,8 @@
       "Perfect secrecy requires authentication"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "One-Time Pad скрывает содержание идеально при одноразовом случайном ключе, но позволяет изменять биты сообщения через изменение шифротекста. Это демонстрирует независимость секретности и целостности."
   },
   {
     "id": 234,
@@ -2815,7 +3047,8 @@
       "One key for encryption only"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Композиция использует независимые секретные ключи: K_enc для шифрования и K_mac для вычисления и проверки тега."
   },
   {
     "id": 235,
@@ -2827,7 +3060,8 @@
       "By making its contents open to any viewer"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В публичном блокчейне участники могут просматривать опубликованные записи и проверять историю. У приватных блокчейнов доступ может быть ограничен."
   },
   {
     "id": 236,
@@ -2839,7 +3073,8 @@
       "Access to a decryption oracle"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "CCA расширяет модель CPA: противник получает возможность запрашивать расшифрование выбранных шифротекстов, кроме запрещённого проверочного шифротекста."
   },
   {
     "id": 237,
@@ -2851,7 +3086,8 @@
       "Reversing encryption processes"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Одностороннее хеширование даёт компактный дайджест, позволяющий проверять целостность по доверенному эталону. Оно не обеспечивает конфиденциальность данных."
   },
   {
     "id": 238,
@@ -2863,7 +3099,8 @@
       "By making it extremely challenging for unauthorised individuals to access or tamper with them"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Шифрование ограничивает чтение интеллектуальных активов посторонними; для защиты от незаметной подмены дополнительно нужны MAC, подпись или аутентифицированное шифрование."
   },
   {
     "id": 239,
@@ -2875,7 +3112,8 @@
       "By MAC addresses"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Блок обычно содержит криптографический хеш предыдущего блока. Изменение предыдущих данных меняет эту ссылку, что позволяет выявить несогласованность."
   },
   {
     "id": 240,
@@ -2887,7 +3125,8 @@
       "At least 75%"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Для эффективного противника вероятность успешной подделки MAC должна быть пренебрежимо малой относительно параметра безопасности."
   },
   {
     "id": 241,
@@ -2899,7 +3138,8 @@
       "It uses the same key for encryption and decryption"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "При асимметричном шифровании используют пару ключей: открытый ключ шифрования и соответствующий приватный ключ расшифрования. У цифровой подписи роли операций другие."
   },
   {
     "id": 242,
@@ -2911,7 +3151,8 @@
       "Disable company monitoring"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Корпоративный VPN позволяет удалённому сотруднику использовать внутренние ресурсы компании через защищённое и контролируемое подключение."
   },
   {
     "id": 243,
@@ -2923,7 +3164,8 @@
       "A group description, its order, and a generator"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Алгоритм генерации группы выдаёт описание G, её порядок и генератор g, необходимые для вычисления групповых операций и протоколов."
   },
   {
     "id": 244,
@@ -2935,7 +3177,8 @@
       "Generates tags only"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Gen создаёт секретный ключ с требуемым параметром безопасности, который впоследствии используется алгоритмами Mac и Vrfy."
   },
   {
     "id": 245,
@@ -2948,7 +3191,8 @@
     ],
     "answer": null,
     "review": "ambiguous",
-    "note": "Subgroup context is missing."
+    "note": "Subgroup context is missing.",
+    "explanation": "Если подгруппа имеет простой порядок q, теорема Лагранжа гарантирует, что она циклическая. Однако в вопросе не дано определение конкретной подгруппы."
   },
   {
     "id": 246,
@@ -2960,7 +3204,8 @@
       "What security property must be achieved or what the attacker must not learn"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Цель безопасности формализует результат защиты: например, противник не может отличить сообщения или создать действительную подделку."
   },
   {
     "id": 247,
@@ -2972,7 +3217,8 @@
       "Request encryption of messages of their choice"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В модели CPA (Chosen Plaintext Attack) противник может выбирать открытые тексты и получать их шифротексты, не зная секретного ключа."
   },
   {
     "id": 248,
@@ -2984,7 +3230,8 @@
       "The attacker can disable encryption"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Активный противник способен вмешиваться в передачу, а пассивный ограничен наблюдением. Поэтому защита целостности моделирует активные возможности."
   },
   {
     "id": 249,
@@ -2996,7 +3243,8 @@
       "To protect confidentiality and integrity of sensitive information"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Криптография помогает защищать конфиденциальность разработок и проверять неизменность данных. Она дополняет, но не заменяет правовую защиту собственности."
   },
   {
     "id": 250,
@@ -3008,7 +3256,8 @@
       "VPN server"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Датчики влажности почвы измеряют состояние поля и передают данные через сеть, позволяя автоматизировать мониторинг и управление поливом."
   },
   {
     "id": 251,
@@ -3020,7 +3269,8 @@
       "Private-key encryption."
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Для конфиденциальности файлов на собственном диске подходит симметричное шифрование: оно быстро обрабатывает большие объёмы данных без необходимости публичных ключей."
   },
   {
     "id": 252,
@@ -3032,7 +3282,8 @@
       "Increase download speed"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "VPN и Tor используют криптографические механизмы для защищённой передачи по недоверенным сетям. Границы защиты отличаются, поэтому для веб-сайтов также важен HTTPS."
   },
   {
     "id": 253,
@@ -3044,7 +3295,8 @@
       "By removing cryptography"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Автоматизация позволяет выполнять предопределённые процедуры без ручного посредничества, сокращая задержки и количество повторяющихся действий."
   },
   {
     "id": 254,
@@ -3056,7 +3308,8 @@
       "Non-repudiation"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Целостность (Integrity) — сохранение корректности и полноты данных и возможность обнаруживать несанкционированные изменения."
   },
   {
     "id": 255,
@@ -3068,7 +3321,8 @@
       "Yes, secrecy is required"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "MAC проверяет подлинность сообщения независимо от его конфиденциальности. Сообщение может передаваться открытым текстом, если скрывать содержание не требуется."
   },
   {
     "id": 256,
@@ -3080,7 +3334,8 @@
       "The key becomes longer"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В простой схеме pseudo-OTP один ключ даёт одну и ту же маску. Её повторное использование раскрывает связь между открытыми текстами и нарушает секретность."
   },
   {
     "id": 257,
@@ -3092,7 +3347,8 @@
       "To reduce encryption time"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Знание стоимости факторизации помогает подобрать размер модуля RSA под требуемый уровень криптостойкости."
   },
   {
     "id": 258,
@@ -3104,7 +3360,8 @@
       "Prime factorization"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Repeated squaring вычисляет A², A⁴, A⁸ и последующие степени по модулю, используя двоичное представление показателя и O(log B) шагов."
   },
   {
     "id": 259,
@@ -3116,7 +3373,8 @@
       "Security against memory attacks"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "CPA-security — неразличимость шифротекстов даже для противника, которому разрешено запрашивать шифрование выбранных открытых текстов."
   },
   {
     "id": 260,
@@ -3128,7 +3386,8 @@
       "8"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В учебной схеме plain RSA проверяем s^e mod N = m. Для s=8 получаем 8³ mod 55 = 512 mod 55 = 17, поэтому правильна подпись 8. В реальности нужна безопасная схема подписи с кодированием."
   },
   {
     "id": 261,
@@ -3140,7 +3399,8 @@
       "Encryption keys"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Специализированные алгоритмы используют алгебраические особенности конкретной группы или представления её элементов, что может дать преимущество перед generic-методами."
   },
   {
     "id": 262,
@@ -3152,7 +3412,8 @@
       "The attacker cannot send messages"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В CCA-эксперименте нельзя запросить расшифрование самого проверочного шифротекста: иначе противник сразу увидел бы выбранное сообщение."
   },
   {
     "id": 263,
@@ -3164,7 +3425,8 @@
       "HTTP over TLS/SSL"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "HTTPS — HTTP, защищённый TLS. SSL встречается в историческом названии, но его устаревшие версии не следует использовать."
   },
   {
     "id": 264,
@@ -3176,7 +3438,8 @@
       "Key secrecy"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Цель MAC — экзистенциальная неподделываемость: противник не может создать корректный тег для нового сообщения даже после допустимых запросов тегов."
   },
   {
     "id": 265,
@@ -3188,7 +3451,8 @@
       "It uses only public keys"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Симметричное шифрование использует общий секретный ключ для шифрования и расшифрования. Это отличается от пары ключей в асимметричных схемах."
   },
   {
     "id": 266,
@@ -3200,7 +3464,8 @@
       "Only encryption strength"
     ],
     "answer": 1,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Надёжность реальной системы определяется не только алгоритмом, но и тем, как он взаимодействует с протоколами, параметрами и управлением ключами."
   },
   {
     "id": 267,
@@ -3212,7 +3477,8 @@
       "To replace wired networks"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Беспроводная безопасность защищает устройства и каналы связи от неавторизованного доступа, прослушивания и подмены данных."
   },
   {
     "id": 268,
@@ -3224,7 +3490,8 @@
       "It requires a physical meeting"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Публично-ключевые механизмы позволяют согласовать секрет через наблюдаемый канал без заранее общего ключа. Для защиты от активной подмены требуется аутентификация."
   },
   {
     "id": 269,
@@ -3236,7 +3503,8 @@
       "Data Encryption Standard (DES)"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "RSA — асимметричный алгоритм среди перечисленных. Blowfish, Twofish и DES относятся к симметричным блочным шифрам. Современный TLS часто использует эллиптические кривые для обмена ключами."
   },
   {
     "id": 270,
@@ -3248,7 +3516,8 @@
       "When it encrypts a message"
     ],
     "answer": 0,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В Forge-эксперименте противник выигрывает, если предъявляет действительный тег к сообщению, которое ранее не запрашивал у MAC-оракула."
   },
   {
     "id": 271,
@@ -3260,7 +3529,8 @@
       "Network, Transport, Session, Application, Data Link, Physical, Presentation"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Правильный порядок снизу вверх: Physical → Data Link → Network → Transport → Session → Presentation → Application."
   },
   {
     "id": 272,
@@ -3272,7 +3542,8 @@
       "To disable payments"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Смарт-контракты могут автоматизировать перечисление средств, расчёты по кредитам и условное хранение активов (escrow) согласно заданным правилам."
   },
   {
     "id": 273,
@@ -3284,7 +3555,8 @@
       "To reduce processing speed"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "IoT передаёт измерения и команды, часто содержащие чувствительные сведения. Криптографическая защита помогает скрывать данные и обнаруживать подмену."
   },
   {
     "id": 274,
@@ -3296,7 +3568,8 @@
       "It makes encryption deterministic"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "CPA учитывает реальную возможность противника влиять на открытые данные и наблюдать результат шифрования. Поэтому это базовое требование конфиденциальности современных схем."
   },
   {
     "id": 275,
@@ -3308,7 +3581,8 @@
       "The final value stored in T"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Когда B становится нулём, все биты показателя обработаны. Переменная T содержит окончательный результат модульного возведения в степень."
   },
   {
     "id": 276,
@@ -3320,7 +3594,8 @@
       "Only ciphertext"
     ],
     "answer": 2,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "В Encrypt-then-Authenticate отправляют шифротекст C и тег MAC(K_mac,C), рассчитанный именно от шифротекста."
   },
   {
     "id": 277,
@@ -3332,6 +3607,7 @@
       "Because they are essential for ensuring security and integrity of cryptographic systems"
     ],
     "answer": 3,
-    "review": "reviewed"
+    "review": "reviewed",
+    "explanation": "Без управления жизненным циклом ключей невозможно гарантировать их секретность и доступность: необходимо безопасно генерировать, хранить, обновлять и отзывать ключи."
   }
 ]
